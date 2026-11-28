@@ -871,6 +871,18 @@
       "vorrat_count": 7
     },
     {
+      "slug": "wodka-tomaten",
+      "title": "Wodka-Tomaten",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/wodka-tomaten/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fwodka-tomaten%2F&source=web",
+      "source_json": "recipes/wodka-tomaten.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/wodka-tomaten/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fwodka-tomaten%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
+    },
+    {
       "slug": "zitronenpasta-zucchini-ricotta",
       "title": "Zitronenpasta mit Zucchini und Ricotta",
       "portions": 3,
