@@ -77,6 +77,13 @@
     "updated": "2026-09-25T11:41:23Z"
   },
   {
+    "slug": "eiweiss-haehnchen-wrap",
+    "title": "Eiweiss-Hähnchen-Wrap",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/eiweiss-haehnchen-wrap.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eiweiss-haehnchen-wrap/",
+    "updated": "2026-11-30T05:44:53Z"
+  },
+  {
     "slug": "erdnuss-nudeln",
     "title": "Erdnuss-Nudeln",
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/erdnuss-nudeln.pdf",
@@ -152,6 +159,13 @@
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/guenstige-schmorstuecke-metzger.pdf",
     "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/guenstige-schmorstuecke-metzger/",
     "updated": "2026-10-13T21:13:29Z"
+  },
+  {
+    "slug": "hack-kartoffel-eintopf",
+    "title": "Hack-Kartoffel-Eintopf mit Gurken-Avocado-Salat",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/hack-kartoffel-eintopf.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/hack-kartoffel-eintopf/",
+    "updated": "2026-11-30T05:44:49Z"
   },
   {
     "slug": "haehnchen-fleischbaellchen-kraeuter-orzo",
@@ -294,6 +308,13 @@
     "updated": "2026-10-14T20:34:59Z"
   },
   {
+    "slug": "lebkuchen-pancakes",
+    "title": "Lebkuchen-Pancakes",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/lebkuchen-pancakes.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lebkuchen-pancakes/",
+    "updated": "2026-11-30T05:44:56Z"
+  },
+  {
     "slug": "linsen-harissa-tomaten-sauce",
     "title": "Linsen mit Harissa-Tomaten-Sauce",
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/linsen-harissa-tomaten-sauce.pdf",
@@ -392,6 +413,13 @@
     "updated": "2026-10-26T20:32:12Z"
   },
   {
+    "slug": "pizzatasche-haehnchenhack",
+    "title": "Pizzatasche aus Hähnchenhack",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/pizzatasche-haehnchenhack.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pizzatasche-haehnchenhack/",
+    "updated": "2026-11-30T05:45:08Z"
+  },
+  {
     "slug": "protein-bolognese-fuer-kinder",
     "title": "Protein-Bolognese für Kinder",
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/protein-bolognese-fuer-kinder.pdf",
@@ -425,6 +453,13 @@
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/rajma-masala.pdf",
     "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rajma-masala/",
     "updated": "2026-09-25T11:47:22Z"
+  },
+  {
+    "slug": "rosenkohl-honig-senf",
+    "title": "Gerösteter Rosenkohl mit Speck und Honig-Senf",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/rosenkohl-honig-senf.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rosenkohl-honig-senf/",
+    "updated": "2026-11-30T05:45:02Z"
   },
   {
     "slug": "rote-linsen-mealprep-drei-gerichte",
@@ -476,6 +511,13 @@
     "updated": "2026-10-19T07:32:50Z"
   },
   {
+    "slug": "suesskartoffel-omelett",
+    "title": "Süsskartoffel-Omelett",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/suesskartoffel-omelett.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/suesskartoffel-omelett/",
+    "updated": "2026-11-30T05:44:59Z"
+  },
+  {
     "slug": "sushi-wuerfel-eiswuerfelform",
     "title": "Sushi-Würfel aus der Eiswürfelform",
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/sushi-wuerfel-eiswuerfelform.pdf",
@@ -490,11 +532,25 @@
     "updated": "2026-10-07T21:09:17Z"
   },
   {
+    "slug": "umgedrehte-zwiebeltarte",
+    "title": "Umgedrehte Zwiebeltarte",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/umgedrehte-zwiebeltarte.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/umgedrehte-zwiebeltarte/",
+    "updated": "2026-11-30T05:45:10Z"
+  },
+  {
     "slug": "verdrehte-apfelkuchen-rollen",
     "title": "Verdrehte Apfelkuchen-Rollen",
     "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/verdrehte-apfelkuchen-rollen.pdf",
     "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/verdrehte-apfelkuchen-rollen/",
     "updated": "2026-09-25T11:48:21Z"
+  },
+  {
+    "slug": "weisskohl-aus-dem-ofen",
+    "title": "Weisskohl aus dem Ofen",
+    "pdf": "https://r25-foodporn.github.io/rezept-sammlung/pdf/weisskohl-aus-dem-ofen.pdf",
+    "page": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/weisskohl-aus-dem-ofen/",
+    "updated": "2026-11-30T05:45:05Z"
   },
   {
     "slug": "wodka-tomaten",

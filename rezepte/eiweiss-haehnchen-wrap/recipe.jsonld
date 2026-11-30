@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Eiweiss-Hähnchen-Wrap",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Nach Madelaine Rascan, Mengen weitgehend unklar",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Hähnchenbrust (unklar, vorbereitet, im Clip in Scheiben)",
+    "Eiweiss (unklar, steif geschlagen)",
+    "rote Zwiebel (unklar)",
+    "Gurke (unklar)",
+    "Tomate (unklar)",
+    "Rucola (unklar)",
+    "mageres griechisches Joghurt (unklar, für die Sauce)",
+    "Dill (unklar, frisch, für die Sauce)",
+    "Zitrone (unklar, für die Sauce)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Ofen auf 200 °C stellen, laut Clip 400 °F. Eiweiss steif schlagen, italienische Kräuter und etwas Salz unterheben, auf Backpapier in einer eingefetteten Form gleichmässig verteilen, ca. 8 Minuten backen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Sauce mischen: mageres griechisches Joghurt, Dill, Knoblauchpulver, Zitrone und Salz."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Wrap vom Papier lösen. Sauce, Hähnchenscheiben, Gurke, Tomate, rote Zwiebel, Rucola, Parmesan, Hot-Sauce, Salz und Pfeffer darauf geben und einrollen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eiweiss-haehnchen-wrap/"
+}

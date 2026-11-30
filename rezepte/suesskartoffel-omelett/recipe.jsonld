@@ -1,0 +1,31 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Süsskartoffel-Omelett",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Nach Madelaine Rascan, ohne Mengen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1  Süsskartoffel (geschält, Grösse nach Wahl)",
+    "Eier und Eiweiss (unklar, Anzahl nicht genannt)",
+    "Light-Mozzarella (unklar)",
+    "Hüttenkäse (unklar, optional, in der Mitte)",
+    "Tomaten (unklar, optional)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Süsskartoffel schälen und reiben bzw. als dünne Lage in die Pfanne bringen. Im Clip klebt sie; die Hostin drückt mit der blossen Hand nach. Das ist unsicher, nicht so nachmachen, Spatel oder Reibe verwenden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Mit Deckel weitergaren. Eier und Eiweiss, Light-Mozzarella, Salz, optional Hüttenkäse und Tomaten dazugeben, zusammenrollen und sofort essen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/suesskartoffel-omelett/"
+}

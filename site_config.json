@@ -233,6 +233,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "eiweiss-haehnchen-wrap",
+      "title": "Eiweiss-Hähnchen-Wrap",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eiweiss-haehnchen-wrap/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Feiweiss-haehnchen-wrap%2F&source=web",
+      "source_json": "recipes/eiweiss-haehnchen-wrap.json",
+      "frisch_count": 9,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eiweiss-haehnchen-wrap/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Feiweiss-haehnchen-wrap%2Fvorrat%2F&source=web",
+      "vorrat_count": 8
+    },
+    {
       "slug": "erdnuss-nudeln",
       "title": "Erdnuss-Nudeln",
       "portions": "unklar",
@@ -373,6 +385,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/guenstige-schmorstuecke-metzger/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fguenstige-schmorstuecke-metzger%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
       "vorrat_count": 8
+    },
+    {
+      "slug": "hack-kartoffel-eintopf",
+      "title": "Hack-Kartoffel-Eintopf mit Gurken-Avocado-Salat",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/hack-kartoffel-eintopf/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fhack-kartoffel-eintopf%2F&source=web",
+      "source_json": "recipes/hack-kartoffel-eintopf.json",
+      "frisch_count": 10,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/hack-kartoffel-eintopf/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fhack-kartoffel-eintopf%2Fvorrat%2F&source=web",
+      "vorrat_count": 11
     },
     {
       "slug": "haehnchen-fleischbaellchen-kraeuter-orzo",
@@ -603,6 +627,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "lebkuchen-pancakes",
+      "title": "Lebkuchen-Pancakes",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lebkuchen-pancakes/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Flebkuchen-pancakes%2F&source=web",
+      "source_json": "recipes/lebkuchen-pancakes.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lebkuchen-pancakes/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Flebkuchen-pancakes%2Fvorrat%2F&source=web",
+      "vorrat_count": 13
+    },
+    {
       "slug": "lustige-omeletts-oktopus-minion-schweinchen",
       "title": "Lustige Omeletts: Würstchen-Oktopus, Minion, Schweinchen",
       "portions": "unklar",
@@ -715,6 +751,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "pizzatasche-haehnchenhack",
+      "title": "Pizzatasche aus Hähnchenhack",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pizzatasche-haehnchenhack/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpizzatasche-haehnchenhack%2F&source=web",
+      "source_json": "recipes/pizzatasche-haehnchenhack.json",
+      "frisch_count": 3,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pizzatasche-haehnchenhack/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpizzatasche-haehnchenhack%2Fvorrat%2F&source=web",
+      "vorrat_count": 8
+    },
+    {
       "slug": "protein-bolognese-fuer-kinder",
       "title": "Protein-Bolognese für Kinder",
       "portions": 4,
@@ -773,6 +821,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rajma-masala/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Frajma-masala%2Fvorrat%2F&source=web&baseQuantity=6&requestedQuantity=6",
       "vorrat_count": 21
+    },
+    {
+      "slug": "rosenkohl-honig-senf",
+      "title": "Gerösteter Rosenkohl mit Speck und Honig-Senf",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rosenkohl-honig-senf/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Frosenkohl-honig-senf%2F&source=web",
+      "source_json": "recipes/rosenkohl-honig-senf.json",
+      "frisch_count": 3,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rosenkohl-honig-senf/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Frosenkohl-honig-senf%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
     },
     {
       "slug": "rote-linsen-mealprep-drei-gerichte",
@@ -847,6 +907,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "suesskartoffel-omelett",
+      "title": "Süsskartoffel-Omelett",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/suesskartoffel-omelett/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsuesskartoffel-omelett%2F&source=web",
+      "source_json": "recipes/suesskartoffel-omelett.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/suesskartoffel-omelett/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsuesskartoffel-omelett%2Fvorrat%2F&source=web",
+      "vorrat_count": 1
+    },
+    {
       "slug": "sushi-wuerfel-eiswuerfelform",
       "title": "Sushi-Würfel aus der Eiswürfelform",
       "portions": "unklar",
@@ -869,6 +941,27 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/thai-rindfleischsalat-yum-neua/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fthai-rindfleischsalat-yum-neua%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
       "vorrat_count": 7
+    },
+    {
+      "slug": "umgedrehte-zwiebeltarte",
+      "title": "Umgedrehte Zwiebeltarte",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/umgedrehte-zwiebeltarte/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fumgedrehte-zwiebeltarte%2F&source=web",
+      "source_json": "recipes/umgedrehte-zwiebeltarte.json",
+      "frisch_count": 4
+    },
+    {
+      "slug": "weisskohl-aus-dem-ofen",
+      "title": "Weisskohl aus dem Ofen",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/weisskohl-aus-dem-ofen/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fweisskohl-aus-dem-ofen%2F&source=web",
+      "source_json": "recipes/weisskohl-aus-dem-ofen.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/weisskohl-aus-dem-ofen/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fweisskohl-aus-dem-ofen%2Fvorrat%2F&source=web",
+      "vorrat_count": 10
     },
     {
       "slug": "wodka-tomaten",

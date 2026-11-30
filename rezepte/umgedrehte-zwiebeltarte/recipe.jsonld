@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Umgedrehte Zwiebeltarte",
+  "author": {
+    "@type": "Person",
+    "name": "Erin Clarke"
+  },
+  "description": "Nach Erin Clarke, WellPlated, ohne Mengen und Backzeit",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Zwiebeln (unklar)",
+    "Thymian (unklar, frisch im Clip)",
+    "Gruyère (unklar)",
+    "Blätterteig (unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Zwiebeln, Thymian und Gruyère auf einem Backblech schichten, mit Blätterteig bedecken, backen bis der Teig golden und knusprig ist. Temperatur und Backzeit nennt der Clip nicht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Wenden: karamellisierte Zwiebeln und geschmolzener Käse liegen dann auf dem Teig. Im Clip als einfacher Apéro gedacht."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/umgedrehte-zwiebeltarte/"
+}

@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Hack-Kartoffel-Eintopf mit Gurken-Avocado-Salat",
+  "author": {
+    "@type": "Person",
+    "name": "Essen Recipes"
+  },
+  "description": "Nach Essen Recipes, Mengen aus der Untertitelspur",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "450 g Hackfleisch (laut Clip, Quelle 1 lb)",
+    "1  Zwiebel (mittelgross, fein gewürfelt, laut Clip ca. 150 g bzw. 1 Tasse)",
+    "2  Knoblauchzehen",
+    "2  Karotten (mittlere, geschält und geschnitten)",
+    "4  Kartoffeln (mittlere, in mundgerechte Würfel)",
+    "6 bis 7  Gurken (mittlere, geschnitten, für den Salat)",
+    "4  Frühlingszwiebeln (fein geschnitten, für den Salat)",
+    "Koriander oder Petersilie (1 Handvoll, im Clip als Kraut, für den Salat)",
+    "2  Avocados (kleine, für den Salat)",
+    "1/2  Limette (Saft, für den Salat)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Butter in einem grossen Topf schmelzen, Hackfleisch hinein, zerteilen und bräunen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Zwiebel 4 bis 5 Minuten mitdünsten, Knoblauch 30 Sekunden, Tomatenmark 1 bis 2 Minuten, bis es etwas nachdunkelt, Mehl unterrühren, bis es das Fleisch bedeckt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Karotten, Kartoffeln, Lorbeer, Thymian, optional Worcestershire-Sauce, Brühe, Salz und Pfeffer dazu. Aufkratzen, einmal kurz aufkochen, dann bei kleiner Hitze mit leicht gesetztem Deckel 30 bis 35 Minuten köcheln."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Währenddessen den Salat anmachen: Gurken, Frühlingszwiebeln, Kraut, Avocado, Limette, Salz, Pfeffer, Olivenöl und Chiliflocken vorsichtig mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Eintopf 10 Minuten ruhen lassen. Einige Kartoffelstücke im Topf zerdrücken, damit die Brühe ohne Rahm bindet."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/hack-kartoffel-eintopf/"
+}

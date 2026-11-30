@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gerösteter Rosenkohl mit Speck und Honig-Senf – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "bennebenzing"
+  },
+  "description": "Nach bennebenzing, nur die Ofentemperatur ist genannt",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Olivenöl (unklar)",
+    "Pfeffer (unklar)",
+    "Salz (unklar)",
+    "Honig (unklar)",
+    "scharfer Senf (unklar)",
+    "Apfelessig (unklar, ein Schuss)",
+    "Chiliflocken (unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Rosenkohl vorbereiten: Strunk kürzen, äussere Blätter entfernen, halbieren. Mit Olivenöl, Pfeffer und Salz mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Auf ein bereits vorgeheiztes Blech mit der Schnittfläche nach unten legen, etwas Abstand lassen, bei 230 °C Ober-/Unterhitze in den Ofen. Die Backzeit nennt der Clip nicht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Währenddessen Speck in der Pfanne auslassen und herausnehmen. Im Bratfett Honig, scharfen Senf und Apfelessig zu einem klebrigen Sirup einkochen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Den fertig gerösteten Rosenkohl in eine Schüssel geben, Sirup, Speck, Chiliflocken und Parmesan darüber, vermengen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rosenkohl-honig-senf/vorrat/"
+}

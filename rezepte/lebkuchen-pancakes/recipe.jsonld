@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lebkuchen-Pancakes",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Nach Madelaine Rascan, ohne Mengen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Kürbispüree (unklar)",
+    "Eiweiss (unklar)",
+    "1  Ei (ein ganzes Ei)",
+    "mageres griechisches Joghurt (unklar, für das Topping)",
+    "Light-Frischkäse (unklar, optional, wenn der Joghurtgeschmack stört)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Alle Teigzutaten ausser Backpulver mixen, Backpulver zugeben und nur kurz nachmixen. Laut Hostin das Backpulver nicht lange mitblendern."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "In wenig Butter in der Pfanne backen. Die Hostin empfiehlt einen Deckel, auch wenn er nicht passt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Topping aus Joghurt, Vanille, Süssung und Zimt, optional Light-Frischkäse, mit Sirup und Mandelmus schichten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lebkuchen-pancakes/"
+}
