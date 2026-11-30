@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fruchteis oder Smoothie-Bowl mit Erdnussbutter und Kakao – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Alexandra Andersson"
+  },
+  "description": "Nach Alexandra Andersson, ohne Mengen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Erdnussbutter (unklar, in dieser Variante laut Hostin)",
+    "Kakao (unklar, in dieser Variante laut Hostin)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Früchte mit Erdnussbutter und Kakao zu einer kalten Masse verarbeiten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Als Smoothie-Bowl essen, auch am Morgen, oder als Eis."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Reste oder eine zu flüssige Masse in Silikonformen geben und einfrieren, später als Eis am Stiel."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/fruchteis-erdnussbutter-kakao/vorrat/"
+}

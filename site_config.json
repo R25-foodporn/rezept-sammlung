@@ -281,6 +281,18 @@
       "vorrat_count": 5
     },
     {
+      "slug": "fruchteis-erdnussbutter-kakao",
+      "title": "Fruchteis oder Smoothie-Bowl mit Erdnussbutter und Kakao",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/fruchteis-erdnussbutter-kakao/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ffruchteis-erdnussbutter-kakao%2F&source=web",
+      "source_json": "recipes/fruchteis-erdnussbutter-kakao.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/fruchteis-erdnussbutter-kakao/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ffruchteis-erdnussbutter-kakao%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
+    },
+    {
       "slug": "gebackenes-gemuese-balsamicosauce",
       "title": "Gebackenes Gemüse mit Balsamicosauce",
       "portions": 4,
@@ -306,6 +318,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/gebratene-zucchini/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgebratene-zucchini%2Fvorrat%2F&source=web",
       "vorrat_count": 3
+    },
+    {
+      "slug": "gefuellte-kartoffeln-kichererbsen-avocado",
+      "title": "Gefüllte Kartoffeln mit Kichererbsen und Avocado",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/gefuellte-kartoffeln-kichererbsen-avocado/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgefuellte-kartoffeln-kichererbsen-avocado%2F&source=web",
+      "source_json": "recipes/gefuellte-kartoffeln-kichererbsen-avocado.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/gefuellte-kartoffeln-kichererbsen-avocado/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgefuellte-kartoffeln-kichererbsen-avocado%2Fvorrat%2F&source=web",
+      "vorrat_count": 1
     },
     {
       "slug": "gefuellte-zwiebeln",
@@ -433,6 +457,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/honig-chipotle-limetten-pulled-chicken/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fhonig-chipotle-limetten-pulled-chicken%2Fvorrat%2F&source=web&baseQuantity=10&requestedQuantity=10",
       "vorrat_count": 5
+    },
+    {
+      "slug": "ingwer-zimt-getraenk",
+      "title": "Ingwer-Zimt-Getränk",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/ingwer-zimt-getraenk/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fingwer-zimt-getraenk%2F&source=web",
+      "source_json": "recipes/ingwer-zimt-getraenk.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/ingwer-zimt-getraenk/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fingwer-zimt-getraenk%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
     },
     {
       "slug": "jamaikanischer-ital-eintopf",
@@ -603,6 +639,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "koernerbrot-ohne-weizenmehl",
+      "title": "Körnerbrot ohne Weizenmehl, Hefe und Eier",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/koernerbrot-ohne-weizenmehl/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkoernerbrot-ohne-weizenmehl%2F&source=web",
+      "source_json": "recipes/koernerbrot-ohne-weizenmehl.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/koernerbrot-ohne-weizenmehl/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkoernerbrot-ohne-weizenmehl%2Fvorrat%2F&source=web",
+      "vorrat_count": 15
+    },
+    {
       "slug": "kohlrabi-spaghetti-spinat-mascarpone-sauce",
       "title": "Kohlrabi-Spaghetti mit grüner Spinat-Mascarpone-Sauce",
       "portions": 2,
@@ -703,6 +751,18 @@
       "vorrat_count": 14
     },
     {
+      "slug": "one-pan-tomatenpasta",
+      "title": "Cremige Tomatenpasta aus einer Pfanne",
+      "portions": 3,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/one-pan-tomatenpasta/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fone-pan-tomatenpasta%2F&source=web&baseQuantity=3&requestedQuantity=3",
+      "source_json": "recipes/one-pan-tomatenpasta.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/one-pan-tomatenpasta/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fone-pan-tomatenpasta%2Fvorrat%2F&source=web&baseQuantity=3&requestedQuantity=3",
+      "vorrat_count": 12
+    },
+    {
       "slug": "one-pot-dumpling-suppe",
       "title": "One-Pot-Dumpling-Suppe",
       "portions": 2,
@@ -737,6 +797,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pesto-chicken-subs/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpesto-chicken-subs%2Fvorrat%2F&source=web&baseQuantity=12&requestedQuantity=12",
       "vorrat_count": 4
+    },
+    {
+      "slug": "pflanzliche-lasagne",
+      "title": "Pflanzliche Lasagne zum Einfrieren",
+      "portions": 6,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pflanzliche-lasagne/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpflanzliche-lasagne%2F&source=web&baseQuantity=6&requestedQuantity=6",
+      "source_json": "recipes/pflanzliche-lasagne.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pflanzliche-lasagne/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpflanzliche-lasagne%2Fvorrat%2F&source=web&baseQuantity=6&requestedQuantity=6",
+      "vorrat_count": 1
     },
     {
       "slug": "phat-kaphrao",
@@ -847,6 +919,18 @@
       "vorrat_count": 18
     },
     {
+      "slug": "rumpsteak-10-sekunden-trick",
+      "title": "Rumpsteak in der Pfanne, 10-Sekunden-Trick",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rumpsteak-10-sekunden-trick/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Frumpsteak-10-sekunden-trick%2F&source=web",
+      "source_json": "recipes/rumpsteak-10-sekunden-trick.json",
+      "frisch_count": 3,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rumpsteak-10-sekunden-trick/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Frumpsteak-10-sekunden-trick%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "scharfe-poulet-nudelglaeser",
       "title": "Scharfe Poulet-Nudelgläser",
       "portions": 3,
@@ -931,6 +1015,15 @@
       "vorrat_count": 6
     },
     {
+      "slug": "tempeh-bowl",
+      "title": "Ausgewogene Bowl mit Tempeh",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/tempeh-bowl/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ftempeh-bowl%2F&source=web",
+      "source_json": "recipes/tempeh-bowl.json",
+      "frisch_count": 2
+    },
+    {
       "slug": "thai-rindfleischsalat-yum-neua",
       "title": "Thai-Rindfleischsalat (Yum Neua)",
       "portions": 4,
@@ -941,6 +1034,30 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/thai-rindfleischsalat-yum-neua/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fthai-rindfleischsalat-yum-neua%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
       "vorrat_count": 7
+    },
+    {
+      "slug": "thunfisch-zucchini-rollup",
+      "title": "Thunfisch-Zucchini-Rollup",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/thunfisch-zucchini-rollup/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fthunfisch-zucchini-rollup%2F&source=web",
+      "source_json": "recipes/thunfisch-zucchini-rollup.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/thunfisch-zucchini-rollup/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fthunfisch-zucchini-rollup%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
+    },
+    {
+      "slug": "uebernachtpudding-cashewmilch",
+      "title": "Übernachtpudding mit Cashewmilch, Kürbiskernen und Datteln",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/uebernachtpudding-cashewmilch/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fuebernachtpudding-cashewmilch%2F&source=web",
+      "source_json": "recipes/uebernachtpudding-cashewmilch.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/uebernachtpudding-cashewmilch/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fuebernachtpudding-cashewmilch%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
     },
     {
       "slug": "umgedrehte-zwiebeltarte",

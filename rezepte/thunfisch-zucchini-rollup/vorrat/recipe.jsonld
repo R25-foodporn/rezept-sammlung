@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Thunfisch-Zucchini-Rollup – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "SHREDHAPPENS"
+  },
+  "description": "Nach SHREDHAPPENS, Mengen und Ofendaten weitgehend unklar",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "2 Dosen Thunfisch (laut Clip zwei Dosen, Marke im Clip genannt, hier nicht übernommen)",
+    "Mayonnaise (unklar)",
+    "Backpapier"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Zucchini hobeln, trocken tupfen, auf Backpapier legen. Beidseitig eine dünne Käseschicht darauf geben und in den Ofen schieben. Temperatur und Backzeit nennt die Quelle nicht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Füllung aus zwei Dosen Thunfisch, gekochten Eiern, fein gewürfeltem Gemüse, frischen Kräutern, Mayonnaise und Zitronensaft mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die gebackenen Zucchinischeiben mit der Füllung zusammenrollen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/thunfisch-zucchini-rollup/vorrat/"
+}

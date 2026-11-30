@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Körnerbrot ohne Weizenmehl, Hefe und Eier",
+  "author": {
+    "@type": "Person",
+    "name": "We Cook Better"
+  },
+  "description": "Nach We Cook Better, Mengen aus dem manuellen Transkript",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "80 g Grünkohl (ohne Stiele, laut Transkript 1 1/2 cups)",
+    "80 g Broccoli (roh, laut Transkript 1 cup)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "80 g Kürbiskerne und 25 g Sonnenblumenkerne grob mahlen, nicht zu Mus, in eine grosse Schüssel geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Haferflocken, gemahlenen Hafer, Sesam, gemahlene Mandeln, Flohsamenschalenpulver, 40 g ganze Kürbiskerne und Salz zugeben, die trockenen Zutaten gut mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "40 g Chiasamen mahlen, mit 140 ml warmem Wasser verrühren und 10 Minuten quellen lassen, bis ein Chia-Ei entsteht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Stiele vom Grünkohl entfernen. 80 g Grünkohlblätter und 80 g rohen Broccoli fein häckseln, zum Trockenmix geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Chia-Ei unterheben. 20 g Schwarzmelasse in 60 ml warmem Wasser lösen und unterheben. Zuerst mit dem Spatel, dann von Hand kneten, bis der Teig formbar ist wie Knete. 10 Minuten ruhen lassen, damit Flohsamen, Chia und Kerne Wasser aufnehmen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Kurz vor dem Backen 1/2 TL Natron und 1 EL Apfelessig rasch unterheben, nicht zu lange kneten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Teig fest Schicht für Schicht in eine Form 20 mal 9 cm drücken, besonders in die Ecken, damit keine Lufteinschlüsse bleiben. 80 Minuten bei 170 °C backen, laut Transkript 340 °F."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "vollständig auskühlen lassen, erst dann schneiden. Die Hostin serviert es optional mit Pesto."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/koernerbrot-ohne-weizenmehl/",
+  "cookTime": "PT80M"
+}

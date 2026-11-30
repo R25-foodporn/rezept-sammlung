@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pflanzliche Lasagne zum Einfrieren – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Alexandra Andersson"
+  },
+  "description": "Nach Alexandra Andersson, Sauce und Backdaten fehlen",
+  "recipeYield": "6 Portionen",
+  "recipeIngredient": [
+    "käsige Sauce (unklar, Rezept im Clip nicht genannt)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Lasagne mit wechselbarem Gemüse und Tempeh oder zerbröseltem Tofu zubereiten. Die käsige Sauce nennt der Clip nicht, nichts ergänzt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Backtemperatur und Backzeit fehlen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Laut Hostin ergibt der Ansatz etwa sechs Portionen für die Familie, Bandbreite sechs bis acht. Zwei Portionen einfrieren, als Vorrat für unter der Woche. Sie kocht das Gericht typischerweise am Batch-Cooking-Sonntag."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pflanzliche-lasagne/vorrat/"
+}

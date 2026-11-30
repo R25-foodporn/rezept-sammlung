@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cremige Tomatenpasta aus einer Pfanne",
+  "author": {
+    "@type": "Person",
+    "name": "Ahmad Noori"
+  },
+  "description": "Nach Ahmad Noori, Mengen laut Rezeptseite, Nudeln trocken hinein",
+  "recipeYield": "3 Portionen",
+  "recipeIngredient": [
+    "300 g Kirschtomaten (rot und gelb, halbiert, laut Rezeptseite, Quelle 10.5 oz)",
+    "1  rote Zwiebel (kleine, in dünne Scheiben, laut Rezeptseite)",
+    "frischer Spinat (2 Handvoll, laut Rezeptseite)",
+    "3  Knoblauchzehen (in dünne Scheiben, laut Rezeptseite)",
+    "frisches Basilikum (unklar, optional zum Anrichten, laut Rezeptseite)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "In einer grossen, tiefen Pfanne die Nudeln trocken in die Mitte legen. Halbierte Kirschtomaten, Zwiebel, Knoblauch und Spinat darum verteilen. Passierte Tomaten und optional Tomatenmark darauf geben, mit Olivenöl beträufeln."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Oregano, Basilikum, optional Chiliflocken, Salz und Pfeffer darüber streuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Pflanzliche Sahne und Gemüsebrühe angiessen, sodass die Nudeln weitgehend bedeckt sind."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Mit Deckel bei mittlerer Hitze aufkochen und 11 bis 13 Minuten garen, zwischendurch rühren, bis die Nudeln weich sind und die Sauce andickt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Deckel abnehmen, gut rühren, damit die Nudeln die Sauce aufnehmen. Bei Bedarf 2 bis 3 Minuten ohne Deckel etwas einkochen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Mit frischem Basilikum, optional veganem Parmesan oder etwas Olivenöl anrichten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/one-pan-tomatenpasta/",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M"
+}

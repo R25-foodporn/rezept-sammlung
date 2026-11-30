@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ingwer-Zimt-Getränk",
+  "author": {
+    "@type": "Person",
+    "name": "Healthier Than Yesterday"
+  },
+  "description": "Nach Healthier Than Yesterday, Mengen weitgehend unklar",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Ingwer (unklar, etwa daumengrosses Stück, in eine Tasse reiben)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Ein etwa daumengrosses Stück Ingwer in eine Tasse reiben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Zimt dazugeben. Die Menge nennt die Quelle nicht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Mit heissem Wasser aufgiessen. Kein medizinischer Rat und keine Alternative zu einer ärztlichen Behandlung."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/ingwer-zimt-getraenk/"
+}

@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Übernachtpudding mit Cashewmilch, Kürbiskernen und Datteln – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Alexandra Andersson"
+  },
+  "description": "Nach Alexandra Andersson, ohne Mengen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Cashews (unklar, für ungesiebte Cashewmilch)",
+    "Kürbiskerne (unklar, Hostin: für mehr Eisen, seit sie Kinder hat)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Ungesiebte Cashewmilch ansetzen, damit Eiweiss, Ballaststoffe und Nährstoffe erhalten bleiben, so die Hostin."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Kürbiskerne und Datteln zugeben. Über Nacht stehen lassen. Weitere Schritte nennt der Clip nicht."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/uebernachtpudding-cashewmilch/vorrat/"
+}

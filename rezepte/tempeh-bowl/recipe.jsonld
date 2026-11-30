@@ -1,0 +1,28 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Ausgewogene Bowl mit Tempeh",
+  "author": {
+    "@type": "Person",
+    "name": "Alexandra Andersson"
+  },
+  "description": "Nach Alexandra Andersson, Zutaten und Mengen weitgehend unklar",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Tempeh (unklar, im Autotext zuerst temple, laut Clip Tempeh)",
+    "Gemüse nach Wahl (unklar, je nach Saison und Stimmung, Familie darf Zutaten wählen)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Bowl mindestens einmal pro Woche zusammenstellen und je nach Saison und Stimmung wechseln, so die Hostin."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Tempeh verwenden. Weitere Zutaten für Eiweiss, Ballaststoffe, Fett und Gemüse nennt der Clip nicht einzeln. Die Familie darf wählen, was in die Bowl kommt. Weitere Schritte fehlen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/tempeh-bowl/"
+}
