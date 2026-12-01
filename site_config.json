@@ -269,6 +269,18 @@
       "vorrat_count": 7
     },
     {
+      "slug": "filthy-cabbage",
+      "title": "Filthy Cabbage",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/filthy-cabbage/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ffilthy-cabbage%2F&source=web",
+      "source_json": "recipes/filthy-cabbage.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/filthy-cabbage/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ffilthy-cabbage%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
+    },
+    {
       "slug": "franzoesische-apfeltarte",
       "title": "Französische Apfeltarte",
       "portions": 6,

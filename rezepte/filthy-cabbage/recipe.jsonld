@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Filthy Cabbage",
+  "author": {
+    "@type": "Person",
+    "name": "BigYellowGuyCooks"
+  },
+  "description": "Kohl mit Rinderhack, nach BigYellowGuyCooks",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "900 g Rinderhack (im Video 2 lb, rund 900 g, Umrechnung nicht im Video)",
+    "Paprika (unklar, Menge und Farbe im Video nicht genannt, fein gewürfelt)",
+    "Zwiebeln (unklar, Menge im Video nicht genannt, fein gewürfelt)",
+    "1 Handvoll Knoblauch (gehackt, genaue Menge unklar, laut Transkript a handful)",
+    "Kohl (unklar, im Video the cabbage und all of it, Sorte, Stückzahl und Gewicht nicht genannt)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "2 lb, rund 900 g, Rinderhack in der Pfanne anbraten. Fett und Bratfond nicht abgiessen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Tomatenmark dazugeben und einkochen lassen, erst dann vermengen. Menge unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Fein gewürfelte Paprika und Zwiebeln in die Pfanne geben und etwa 2 Minuten mitkochen. Grössere Stücke sind laut Host erlaubt. Mengen unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "3 EL Mehl, 2 EL salzfreies Tony Chachere's, 1 EL geräuchertes Paprikapulver, etwa 1 1/2 TL Salz, 2 cups, rund 480 ml, Rinderbrühe, ein paar Spritzer «washy washy» und eine Handvoll gehackten Knoblauch dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Köcheln lassen, während der Kohl geschnitten wird, laut Host der ganze Kohl. Wann der Kohl in die Pfanne kommt und wie lange er darin gart, ist im gesprochenen Text nicht gesagt."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/filthy-cabbage/"
+}
