@@ -1,0 +1,35 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Gemüse-Feta-Quiche – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Gymperium_"
+  },
+  "description": "Nach Gymperium_, Mengen aus der Videobeschreibung",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 EL Olivenöl (laut Videobeschreibung)",
+    "Salz (unklar, Menge im Video nicht genannt)",
+    "Pfeffer (unklar, Menge im Video nicht genannt)",
+    "Paprikapulver (unklar, in der Beschreibung etwas)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Boden bei 180 °C Ober-/Unterhitze etwa 10 bis 15 Minuten backen. Wie der Boden aus den Kartoffeln hergestellt wird, gerieben, in Scheiben, vorgekocht oder roh, ist in Beschreibung und Transkript nicht gesagt. Formgrösse unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Belag darauf geben. Wohin Olivenöl, Salz, Pfeffer und Paprikapulver gehören und wie die Zutaten angeordnet werden, ist im Video nicht genannt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Weitere 25 bis 30 Minuten backen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/gemuese-feta-quiche/vorrat/"
+}

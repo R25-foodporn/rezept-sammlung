@@ -344,6 +344,18 @@
       "vorrat_count": 10
     },
     {
+      "slug": "gemuese-feta-quiche",
+      "title": "Gemüse-Feta-Quiche",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/gemuese-feta-quiche/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgemuese-feta-quiche%2F&source=web",
+      "source_json": "recipes/gemuese-feta-quiche.json",
+      "frisch_count": 10,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/gemuese-feta-quiche/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgemuese-feta-quiche%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "gesunder-new-york-cheesecake",
       "title": "Gesunder New-York-Cheesecake",
       "portions": 8,
