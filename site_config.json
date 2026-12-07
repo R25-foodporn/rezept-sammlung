@@ -711,6 +711,18 @@
       "vorrat_count": 13
     },
     {
+      "slug": "linsen-grissini",
+      "title": "Linsen-Grissini",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/linsen-grissini/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Flinsen-grissini%2F&source=web",
+      "source_json": "recipes/linsen-grissini.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/linsen-grissini/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Flinsen-grissini%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
+    },
+    {
       "slug": "lustige-omeletts-oktopus-minion-schweinchen",
       "title": "Lustige Omeletts: Würstchen-Oktopus, Minion, Schweinchen",
       "portions": "unklar",

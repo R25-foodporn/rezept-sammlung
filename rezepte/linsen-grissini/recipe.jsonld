@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Linsen-Grissini",
+  "author": {
+    "@type": "Person",
+    "name": "Andriana Kulchytska"
+  },
+  "description": "Knusprige Stangen aus roten Linsen, nach Andriana Kulchytska",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 Stück Ei (laut Beschreibung)",
+    "geriebener Käse (unklar, Menge und Sorte in keiner Quelle genannt)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Rote Linsen in Wasser einweichen, laut Beschreibung 3 bis 4 Stunden, laut Transkript «ein paar Stunden», zugedeckt an einem warmen Ort. Im Transkript 2 Gläser Wasser auf 1 Glas Linsen, in der Beschreibung ohne Wassermenge."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Linsen gut spülen und abtropfen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Linsen, geriebenen Käse, Ei, Olivenöl, Salz, süsse Paprika und Kurkuma in einen Mixer geben, den Sesam noch nicht, und zu einer homogenen Masse pürieren. Im Transkript wird das Öl zuerst vergessen und nachträglich ergänzt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Masse in einen Spritzbeutel füllen und mit Geduld dünne, gerade Stangen auf ein mit Backpapier ausgelegtes Blech spritzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Mit Sesam bestreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Im vorgeheizten Ofen bei 180 °C Ober-/Unterhitze backen, bis die Stangen goldbraun und knusprig sind. Laut Beschreibung 20 bis 25 Minuten, laut Transkript etwa 15 Minuten. Der Widerspruch ist nicht aufgelöst, deshalb Zeit unklar und im Auge behalten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/linsen-grissini/"
+}
