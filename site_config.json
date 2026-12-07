@@ -197,6 +197,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "cottage-cheese-wrap",
+      "title": "Cottage-Cheese-Wrap",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cottage-cheese-wrap/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcottage-cheese-wrap%2F&source=web",
+      "source_json": "recipes/cottage-cheese-wrap.json",
+      "frisch_count": 7,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cottage-cheese-wrap/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcottage-cheese-wrap%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
+    },
+    {
       "slug": "couscoussalat-pfannengemuese",
       "title": "Couscoussalat mit Pfannengemüse",
       "portions": 6,

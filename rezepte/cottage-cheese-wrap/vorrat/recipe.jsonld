@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cottage-Cheese-Wrap – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Gebackener Wrap aus Cottage Cheese und Ei, nach Madelaine Rascan",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Salz (unklar, etwas, für den Teig)",
+    "Knoblauchpulver (unklar, etwas, für den Teig)",
+    "Pesto (für die Füllung, im Video hausgemacht, wenig, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Cottage Cheese, Eier, Salz, Knoblauchpulver und optional geriebenen Parmesan in den Mixer geben und nur so lange pürieren, bis die Masse glatt ist. Sie soll nicht flüssig werden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Masse von der Mitte her im Kreis aufs Blech giessen, die Unterlage ist im Video nicht genannt. Vorsichtig zu einem Fladen formen, nicht zu dünn, sonst reisst er."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Bei 350 °F, rund 175 °C, die Umrechnung steht nicht im Video, backen. Die Hostin plante etwa 25 Minuten, tatsächlich waren es etwa 30 Minuten. Ober-/Unterhitze oder Umluft unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Etwa 5 Minuten abkühlen lassen, dann ablösen, sonst reisst der Wrap."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Füllung vom Rand her einlegen, damit sich der Wrap rollen lässt: Pecorino Romano, Cherrytomaten, Putenbacon und Kürbis, zuletzt wenig Pesto. Mengen nicht genannt. Laut Hostin ist Fleisch optional, man kann auch nur Gemüse oder Fette einfüllen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Aufrollen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Kleinkinder, nicht aus dem Video: Salz im Teig weglassen. Pecorino, Putenbacon und Pesto sind salzig, Pesto enthält oft Nüsse, deshalb weglassen oder nur sehr wenig verwenden. Cherrytomaten klein schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cottage-cheese-wrap/vorrat/"
+}
