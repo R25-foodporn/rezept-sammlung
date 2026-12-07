@@ -1,7 +1,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Recipe",
-  "name": "Griessbrei für Martin – Vorrat",
+  "name": "Griessbrei für Kleinkinder",
   "author": {
     "@type": "Person",
     "name": "Eigener Vorschlag Essen, nicht aus einer Quelle"
@@ -9,8 +9,7 @@
   "description": "Ohne Zucker, Honig und Salz – nur mit Birnen- oder Apfelmus gesüsst",
   "recipeYield": "Portionen unklar",
   "recipeIngredient": [
-    "25 g Hartweizen- oder Dinkelgriess (z. B. M-Classic Hartweizengriess; Weichweizengriess wird feiner)",
-    "Birnen- oder Apfelmus (Menge unklar; ohne Zuckerzusatz)"
+    "250 ml Vollmilch"
   ],
   "recipeInstructions": [
     {
@@ -46,9 +45,9 @@
     {
       "@type": "HowToStep",
       "position": 7,
-      "text": "Für Martin, fast 1 J.: vor dem Essen abkühlen lassen und die Temperatur prüfen. Gabriel, 3 J., kann mitessen."
+      "text": "Für Kleinkinder (ca. 1 J.): vor dem Essen abkühlen lassen und die Temperatur prüfen. Auch für Kleinkinder (ca. 3 J.) geeignet."
     }
   ],
-  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/griessbrei-fuer-martin/vorrat/",
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/griessbrei-kleinkind/",
   "totalTime": "PT10M"
 }
