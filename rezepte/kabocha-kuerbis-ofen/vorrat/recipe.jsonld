@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kabocha-Kürbis aus dem Ofen – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Ganz gebacken, dann in Stücke gebrochen, nach Madelaine Rascan",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Avocadoöl (ein bisschen, Menge unklar)",
+    "Sprühöl (kurzer Sprühstoss)",
+    "Salz (ein guter Teil, Menge unklar)",
+    "Backpapier (für zwei Bleche)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Ofen auf 400 Grad stellen. Im Transkript fehlt die Einheit, vermutlich °F, das wären rund 200 °C (Vorschlag). Ober-/Unterhitze oder Umluft unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Den ganzen Kürbis mit einem scharfen Messer vier- bis fünfmal rundum bis zur Mitte einstechen, damit er im Ofen nicht explodiert."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Ganz in den Ofen geben: grosse Kürbisse etwa 25 Minuten, kleinere etwa 20 Minuten. Länger ist laut Hostin kein Problem. Optional den Ofen ausschalten und etwa 10 bis 15 Minuten nachgaren lassen, oder herausnehmen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Etwa 15 Minuten abkühlen lassen, er fühlt sich dann an wie eine gebackene Birne. Halbieren und die Kerne mit einem Löffel entfernen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Schale mit einem scharfen Messer dünn abziehen. Die Schale ist laut Hostin essbar, dann Bio wählen und sehr gut waschen. Handschuhe sind optional, die Hände färben sich orange."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Fruchtfleisch in mundgerechte Stücke gleicher Grösse brechen und auf zwei mit Backpapier ausgelegte Bleche legen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Mit Avocadoöl, einem kurzen Sprühstoss und Salz würzen und nochmals bei gleicher Temperatur backen, 10 bis 25 Minuten, bis eine leichte Bräune entsteht. Oder nur salzen und so essen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Abkühlen lassen und in Glasbehältern im Kühlschrank aufbewahren. Zu Cottage Cheese, in Rührei, in Bowls oder in Salaten essen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Kleinkinder, nicht aus dem Video: ohne Salz backen und die Stücke zerdrücken oder klein schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kabocha-kuerbis-ofen/vorrat/"
+}

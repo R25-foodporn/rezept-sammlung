@@ -546,6 +546,18 @@
       ]
     },
     {
+      "slug": "kabocha-kuerbis-ofen",
+      "title": "Kabocha-Kürbis aus dem Ofen",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kabocha-kuerbis-ofen/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkabocha-kuerbis-ofen%2F&source=web",
+      "source_json": "recipes/kabocha-kuerbis-ofen.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kabocha-kuerbis-ofen/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkabocha-kuerbis-ofen%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "karotten-tarte-tatin",
       "title": "Karotten-Tarte-Tatin",
       "portions": "unklar",
