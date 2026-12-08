@@ -799,6 +799,18 @@
       ]
     },
     {
+      "slug": "ofen-blumenkohl-joghurt-senf-dip",
+      "title": "Ofen-Blumenkohl mit Knoblauch, Kurkuma und Joghurt-Senf-Dip",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/ofen-blumenkohl-joghurt-senf-dip/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fofen-blumenkohl-joghurt-senf-dip%2F&source=web",
+      "source_json": "recipes/ofen-blumenkohl-joghurt-senf-dip.json",
+      "frisch_count": 3,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/ofen-blumenkohl-joghurt-senf-dip/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fofen-blumenkohl-joghurt-senf-dip%2Fvorrat%2F&source=web",
+      "vorrat_count": 8
+    },
+    {
       "slug": "ofen-nudeln-tomatensauce-kaese",
       "title": "Ofen-Nudeln mit Tomatensauce und Käse",
       "portions": 2,
