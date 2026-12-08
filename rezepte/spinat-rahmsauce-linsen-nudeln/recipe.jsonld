@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Spinat-Rahmsauce mit Linsen für Nudeln",
+  "author": {
+    "@type": "Person",
+    "name": "Chef_Robskitchen"
+  },
+  "description": "Gemüsesauce mit Linsen, nach Chef_Robskitchen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Zwiebeln (Menge unklar, zum Anschwitzen)",
+    "Pilze (Menge und Sorte unklar, zum Anschwitzen)",
+    "Karotten (Menge unklar, zum Anschwitzen)",
+    "Petersilienwurzeln (Menge unklar, zum Anschwitzen)",
+    "Spinat (Menge und Art unklar, ganz am Ende zugeben)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Zwiebeln, Pilze, Karotten und Petersilienwurzeln anschwitzen. Fett und Mengen sind im Video nicht genannt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Linsen dazugeben. Ob getrocknet, aus der Dose oder vorgekocht, ist unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Mit Kokosmilch auffüllen. Laut Chef geht auch Sahne, die Wahl bleibt offen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Spinat ganz am Ende zugeben, damit die Sauce grün und nicht braun bleibt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Mit Steinsalz ein bisschen würzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Zu Nudeln servieren. Laut Chef die Nudeln so lassen, wie sie sind, und nur die Sauce verbessern. Neue Sauce ohne Druck anbieten: auf den Tisch stellen, probieren darf man, muss aber nicht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Kleinkinder, nicht aus dem Video: Salz weglassen und die Sauce fein pürieren."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/spinat-rahmsauce-linsen-nudeln/"
+}

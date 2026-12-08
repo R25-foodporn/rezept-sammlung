@@ -1063,6 +1063,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "spinat-rahmsauce-linsen-nudeln",
+      "title": "Spinat-Rahmsauce mit Linsen für Nudeln",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/spinat-rahmsauce-linsen-nudeln/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fspinat-rahmsauce-linsen-nudeln%2F&source=web",
+      "source_json": "recipes/spinat-rahmsauce-linsen-nudeln.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/spinat-rahmsauce-linsen-nudeln/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fspinat-rahmsauce-linsen-nudeln%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "suesskartoffel-omelett",
       "title": "Süsskartoffel-Omelett",
       "portions": "unklar",
