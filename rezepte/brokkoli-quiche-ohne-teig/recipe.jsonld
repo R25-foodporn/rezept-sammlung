@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brokkoli-Quiche ohne Teig",
+  "author": {
+    "@type": "Person",
+    "name": "Gymperium_"
+  },
+  "description": "Boden aus gegartem Brokkoli, nach Gymperium_",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "400 g Brokkoli (gegart, laut Beschreibung)",
+    "100 g Karotte (gerieben, laut Beschreibung)",
+    "1/2 Stück Paprika (gewürfelt, Farbe unklar)",
+    "50 g Mais (laut Beschreibung)",
+    "1 Stück rote Zwiebel (gehackt, laut Beschreibung)",
+    "3 Stück Eier (mit Chili gemischt, laut Beschreibung)",
+    "Chili (unklar, Menge und Art nicht genannt)",
+    "70 g Reibekäse light (laut Beschreibung)",
+    "50 g Feta light (laut Beschreibung)",
+    "Petersilie (unklar, als Topping)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Gegarten Brokkoli in eine runde Backform geben, Grösse der Form unklar, und mit einem Stampfer zu einem Boden platt drücken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Karotte, Paprika, Zwiebel und Mais darauf verteilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Eier mit dem Chili verquirlen und darübergiessen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Feta und Reibekäse darüberstreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Bei 190 Grad Ober-/Unterhitze 25 bis 30 Minuten backen. Das Transkript nennt nur 25 Minuten ohne Temperatur, die Beschreibung 25 bis 30 Minuten bei 190 Grad."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Mit Petersilie als Topping servieren."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/brokkoli-quiche-ohne-teig/"
+}

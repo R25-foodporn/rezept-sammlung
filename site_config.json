@@ -185,6 +185,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "brokkoli-quiche-ohne-teig",
+      "title": "Brokkoli-Quiche ohne Teig",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/brokkoli-quiche-ohne-teig/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fbrokkoli-quiche-ohne-teig%2F&source=web",
+      "source_json": "recipes/brokkoli-quiche-ohne-teig.json",
+      "frisch_count": 10,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/brokkoli-quiche-ohne-teig/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fbrokkoli-quiche-ohne-teig%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
+    },
+    {
       "slug": "carnivore-brot",
       "title": "Carnivore-Brot",
       "portions": 10,

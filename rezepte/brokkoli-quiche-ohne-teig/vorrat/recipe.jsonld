@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Brokkoli-Quiche ohne Teig – Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Gymperium_"
+  },
+  "description": "Boden aus gegartem Brokkoli, nach Gymperium_",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 EL Olivenöl (laut Beschreibung, Einsatz unklar)",
+    "Salz (unklar, in der Beschreibung etwas, Einsatz unklar)",
+    "Gewürze nach Wahl (unklar, welche und wie viel nicht genannt)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Gegarten Brokkoli in eine runde Backform geben, Grösse der Form unklar, und mit einem Stampfer zu einem Boden platt drücken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Karotte, Paprika, Zwiebel und Mais darauf verteilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Eier mit dem Chili verquirlen und darübergiessen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Feta und Reibekäse darüberstreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Bei 190 Grad Ober-/Unterhitze 25 bis 30 Minuten backen. Das Transkript nennt nur 25 Minuten ohne Temperatur, die Beschreibung 25 bis 30 Minuten bei 190 Grad."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Mit Petersilie als Topping servieren."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/brokkoli-quiche-ohne-teig/vorrat/"
+}
