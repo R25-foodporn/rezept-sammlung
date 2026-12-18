@@ -1,0 +1,55 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Kita-Salat mit Gurke, Karotte und roter Paprika",
+  "author": {
+    "@type": "Person",
+    "name": "Chef_Robskitchen"
+  },
+  "description": "Mit Honig-Apfelessig-Dressing, nach Chef_Robskitchen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Gurke (Menge unklar, klein gewürfelt)",
+    "Karotte (Menge unklar, gerieben)",
+    "rote Paprika (Menge unklar, Schnitt nicht genannt)",
+    "Apfel (Menge unklar, gerieben, für Kinder unter 3)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Gurke klein würfeln."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Karotte direkt in die Schüssel reiben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Rote Paprika dazugeben. Wie sie geschnitten wird, ist nicht gesagt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Ein Dressing aus Steinsalz aus der Mühle, Olivenöl, naturtrübem Apfelessig und ein bisschen Honig dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Für kleine Kinder unter 3 einen geriebenen Apfel dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Alles gut durchmischen und abschmecken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Kleinkinder, nicht aus dem Video: Salz und Honig weglassen oder nur sehr sparsam verwenden und Gurke, Paprika und Apfel fein reiben oder sehr klein schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kita-salat-gurke-karotte-paprika/"
+}

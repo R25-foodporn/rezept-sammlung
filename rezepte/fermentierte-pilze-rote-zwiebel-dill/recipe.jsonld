@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Fermentierte Pilze mit roter Zwiebel, Dill und Olivenöl",
+  "author": {
+    "@type": "Person",
+    "name": "DishByDavid"
+  },
+  "description": "Nach alter osteuropäischer Art, ohne Wasser fermentiert, nach DishByDavid",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 Gallone Pilze (ca. 3,8 l, Sorte nicht genannt)",
+    "Kohlblätter (Menge unklar, für den Glasboden)",
+    "rote Zwiebel (Menge unklar, zum Mischen am Schluss)",
+    "Dill (Menge unklar, zum Mischen am Schluss)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Kohlblätter auf den Boden eines Glases legen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Pilze, Salz und etwas Fenchelsamen darauf schichten und weiter schichten, bis das Glas voll ist. Kein Wasser dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Ein Gewicht darauflegen. Das Salz zieht das Wasser aus den Pilzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die Pilze herunterdrücken, Platz schaffen und weitere Pilze einfüllen. Am nächsten Morgen stehen sie unter Wasser, bis zum nächsten Tag sinken sie auf etwa die Hälfte und liegen in ihrer eigenen Lake."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "3 bis 5 Tage fermentieren lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Abgiessen und mit roter Zwiebel, Dill und Olivenöl mischen. Als Beilage servieren."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/fermentierte-pilze-rote-zwiebel-dill/"
+}

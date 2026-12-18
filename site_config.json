@@ -122,6 +122,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "apfel-rucola-walnuss-salat-ziegenkaese",
+      "title": "Apfel-Rucola-Walnuss-Salat mit Cranberrys und Ziegenkäse",
+      "portions": "4 bis 6",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/apfel-rucola-walnuss-salat-ziegenkaese/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fapfel-rucola-walnuss-salat-ziegenkaese%2F&source=web",
+      "source_json": "recipes/apfel-rucola-walnuss-salat-ziegenkaese.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/apfel-rucola-walnuss-salat-ziegenkaese/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fapfel-rucola-walnuss-salat-ziegenkaese%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
+    },
+    {
       "slug": "apfel-zimt-zupfbrot",
       "title": "Apfel-Zimt-Zupfbrot",
       "portions": 1,
@@ -279,6 +291,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/erdnuss-nudeln/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ferdnuss-nudeln%2Fvorrat%2F&source=web",
       "vorrat_count": 7
+    },
+    {
+      "slug": "fermentierte-pilze-rote-zwiebel-dill",
+      "title": "Fermentierte Pilze mit roter Zwiebel, Dill und Olivenöl",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/fermentierte-pilze-rote-zwiebel-dill/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ffermentierte-pilze-rote-zwiebel-dill%2F&source=web",
+      "source_json": "recipes/fermentierte-pilze-rote-zwiebel-dill.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/fermentierte-pilze-rote-zwiebel-dill/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ffermentierte-pilze-rote-zwiebel-dill%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
     },
     {
       "slug": "feta-olivenoel-dip",
@@ -639,6 +663,18 @@
       "vorrat_count": 5
     },
     {
+      "slug": "kita-salat-gurke-karotte-paprika",
+      "title": "Kita-Salat mit Gurke, Karotte und roter Paprika",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kita-salat-gurke-karotte-paprika/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkita-salat-gurke-karotte-paprika%2F&source=web",
+      "source_json": "recipes/kita-salat-gurke-karotte-paprika.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kita-salat-gurke-karotte-paprika/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkita-salat-gurke-karotte-paprika%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "knoblauch-chili-ramen",
       "title": "Knoblauch-Chili-Ramen",
       "portions": "unklar",
@@ -928,6 +964,18 @@
       "frisch_count": 6,
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-bolognese-fuer-kinder/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fprotein-bolognese-fuer-kinder%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "vorrat_count": 5
+    },
+    {
+      "slug": "protein-linsen-shakshuka-berglinsen",
+      "title": "Protein-Linsen-Shakshuka mit Berglinsen",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-linsen-shakshuka-berglinsen/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fprotein-linsen-shakshuka-berglinsen%2F&source=web",
+      "source_json": "recipes/protein-linsen-shakshuka-berglinsen.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-linsen-shakshuka-berglinsen/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fprotein-linsen-shakshuka-berglinsen%2Fvorrat%2F&source=web",
       "vorrat_count": 5
     },
     {

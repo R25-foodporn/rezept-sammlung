@@ -1,0 +1,51 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Protein-Linsen-Shakshuka mit Berglinsen · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "deepdarkwissen"
+  },
+  "description": "Mit Eiern in der Pfanne, nach deepdarkwissen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 EL Tomatenmark",
+    "Olivenöl (Menge unklar)",
+    "Paprikapulver (Menge unklar)",
+    "Salz (Menge unklar)",
+    "Pfeffer (Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Berglinsen zuerst weich kochen. Kochzeit: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Zwiebel und Jungzwiebeln kleinschneiden und in Olivenöl mit 1 EL Tomatenmark anbraten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "200 ml passierte Tomaten dazugeben, 2 bis 3 Minuten einköcheln lassen und mit Paprikapulver, Salz und Pfeffer würzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die weich gekochten Berglinsen dazugeben und kurz mitbraten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Zwei Mulden formen, 2 Eier hineingeben und abgedeckt stocken lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Zum Schluss mit den frischen grünen Stielen der Jungzwiebeln bestreuen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-linsen-shakshuka-berglinsen/vorrat/"
+}
