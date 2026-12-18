@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Zitronen-Cheesecake-Bowl",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Mit Hüttenkäse und Graham-Cracker-Bröseln, ohne Backen, nach Madelaine Rascan",
+  "recipeYield": "1 Portionen",
+  "recipeIngredient": [
+    "190 g Hüttenkäse (fettarm)",
+    "1/2  Zitrone (Abrieb der halben Zitrone und 1,5 EL Saft, laut Transkript Saft von etwa einer halben Zitrone)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Hüttenkäse, Süssungsmittel, Zitronenabrieb, Zitronensaft, Vanille und Salz in einen Mixer geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Cremig mixen. Wenn es nicht mixt, nach und nach wenig Wasser dazugeben, damit die Creme dick bleibt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die Creme in eine Schale füllen. Man kann sie auch ohne Topping essen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Graham-Cracker in einen Beutel geben, optional etwas Salz dazu, und zerbröseln."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die Brösel als Topping auf die Creme geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Vorschlag für Kleinkinder, nicht aus dem Video: Süssungsmittel und Salz weglassen oder nur sehr sparsam verwenden und die Cracker-Brösel fein zermahlen oder weglassen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/zitronen-cheesecake-bowl/"
+}

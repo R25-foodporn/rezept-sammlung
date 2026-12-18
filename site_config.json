@@ -807,6 +807,18 @@
       "vorrat_count": 1
     },
     {
+      "slug": "mega-protein-eis",
+      "title": "Mega-Protein-Eis",
+      "portions": 1,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mega-protein-eis/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmega-protein-eis%2F&source=web&baseQuantity=1&requestedQuantity=1",
+      "source_json": "recipes/mega-protein-eis.json",
+      "frisch_count": 3,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mega-protein-eis/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmega-protein-eis%2Fvorrat%2F&source=web&baseQuantity=1&requestedQuantity=1",
+      "vorrat_count": 6
+    },
+    {
       "slug": "mehlfreier-schokoladenkuchen",
       "title": "Mehlfreier Schokoladenkuchen",
       "portions": "unklar",
@@ -1247,6 +1259,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/wodka-tomaten/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fwodka-tomaten%2Fvorrat%2F&source=web",
       "vorrat_count": 3
+    },
+    {
+      "slug": "zitronen-cheesecake-bowl",
+      "title": "Zitronen-Cheesecake-Bowl",
+      "portions": 1,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/zitronen-cheesecake-bowl/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fzitronen-cheesecake-bowl%2F&source=web&baseQuantity=1&requestedQuantity=1",
+      "source_json": "recipes/zitronen-cheesecake-bowl.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/zitronen-cheesecake-bowl/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fzitronen-cheesecake-bowl%2Fvorrat%2F&source=web&baseQuantity=1&requestedQuantity=1",
+      "vorrat_count": 5
     },
     {
       "slug": "zitronenpasta-zucchini-ricotta",

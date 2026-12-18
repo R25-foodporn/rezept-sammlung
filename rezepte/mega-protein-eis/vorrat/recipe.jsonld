@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mega-Protein-Eis · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Erdbeer-Schoko-Eis aus dem Mixer, optional mit Erdnussbutter, nach Madelaine Rascan",
+  "recipeYield": "1 Portionen",
+  "recipeIngredient": [
+    "10 g Kakaopulver (ungesüsst)",
+    "30 g Whey-Protein-Isolat (1 Scoop, Schokolade oder Vanille)",
+    "160 g Eiswürfel",
+    "natürliches Süssungsmittel (ein Schuss, Menge nicht genannt)",
+    "15 g Erdnussbutter (natürlich, optional als Topping, oder 30 g PB2, Erdnusspulver)",
+    "Salz (optional, eine Prise für das angerührte PB2)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Einen Mixer verwenden, der Eis zerkleinern kann, zum Beispiel einen Hochleistungsmixer oder Ninja."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Gefrorene Erdbeeren, gefrorene Banane, etwas Wasser, Kakaopulver, Proteinpulver, Eiswürfel und Süssungsmittel in den Mixer geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Zuerst auf einer Stufe zum Eiszerkleinern starten und langsam mixen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Mit dem Wasser sparsam sein und es nach und nach zugeben, sonst wird die Masse ein trinkbarer Smoothie."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Langsam weitermixen, bei ihr etwa 2 Minuten, bis die Masse aufgeht und sich etwa verdoppelt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "In eine Schale füllen und sofort essen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Optional Erdnussbutter oder PB2 darübergeben. PB2 mit etwas Süssungsmittel, einer Prise Salz und etwas Wasser anrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Kleinkinder, nicht aus dem Video: Süssungsmittel und Salz weglassen und Erdnussbutter nur dünn verrührt und nicht in Klecksen daraufgeben."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mega-protein-eis/vorrat/"
+}
