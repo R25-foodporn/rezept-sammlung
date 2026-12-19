@@ -759,6 +759,30 @@
       "vorrat_count": 15
     },
     {
+      "slug": "kohl-gratin-zwiebel-gruyere",
+      "title": "Cremiges Kohl-Gratin mit Zwiebel und Gruyère",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kohl-gratin-zwiebel-gruyere/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkohl-gratin-zwiebel-gruyere%2F&source=web",
+      "source_json": "recipes/kohl-gratin-zwiebel-gruyere.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kohl-gratin-zwiebel-gruyere/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkohl-gratin-zwiebel-gruyere%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
+      "slug": "kohl-omelett-mortadella-provolone",
+      "title": "Kohl-Omelett mit Mortadella, Tomate und Provolone",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kohl-omelett-mortadella-provolone/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkohl-omelett-mortadella-provolone%2F&source=web",
+      "source_json": "recipes/kohl-omelett-mortadella-provolone.json",
+      "frisch_count": 8,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kohl-omelett-mortadella-provolone/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkohl-omelett-mortadella-provolone%2Fvorrat%2F&source=web",
+      "vorrat_count": 5
+    },
+    {
       "slug": "kohlrabi-spaghetti-spinat-mascarpone-sauce",
       "title": "Kohlrabi-Spaghetti mit grüner Spinat-Mascarpone-Sauce",
       "portions": 2,

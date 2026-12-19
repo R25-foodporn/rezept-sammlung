@@ -1,0 +1,93 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Cremiges Kohl-Gratin mit Zwiebel und Gruyère",
+  "author": {
+    "@type": "Person",
+    "name": "Essen Recipes"
+  },
+  "description": "Kohlspalten in Rahm und Brühe mit karamellisierter Zwiebel, überbacken",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1  Weisskohl (mittelgross, in Spalten geschnitten)",
+    "1  gelbe Zwiebel (gross, fein geschnitten)",
+    "2 EL Butter (ungesalzen, aufgeteilt)",
+    "240 ml Rahm (Quelle: 1 cup, 240 ml heavy cream)",
+    "200 g Gruyère (gerieben, Quelle: 2 cups, 7 oz)",
+    "2 TL Thymian (frische Blättchen oder einige ganze Zweige, Untertitel: einige Thymianzweige oder 1/2 TL getrockneter Thymian)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Einen mittelgrossen Kohl in Spalten schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "⏲️ 1 EL Butter in der ofenfesten Pfanne bei mittlerer bis hoher Hitze schmelzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die Kohlspalten etwa 5 bis 6 Minuten anbraten, bis sie auf beiden Seiten goldbraun sind."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Mit Salz und schwarzem Pfeffer würzen und den Kohl beiseitestellen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Eine Zwiebel fein schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ In derselben Pfanne die Zwiebel bei mittlerer bis niedriger Hitze etwa 10 Minuten anbraten, bis sie weich und glasig ist. Mit Salz und schwarzem Pfeffer würzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Den restlichen EL Butter schmelzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "⏲️ 1 EL Balsamico-Essig einrühren und weitere 7 Minuten kochen, bis die Zwiebel eine tiefgoldene Farbe hat."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Die Kohlspalten zurück in die Pfanne geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "120 ml Rinderbrühe angiessen und 240 ml Rahm dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "Einige Thymianzweige oder 1/2 TL getrockneten Thymian dazugeben und mit schwarzem Pfeffer würzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 12,
+      "text": "200 g geriebenen Gruyère darüberstreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 13,
+      "text": "⏲️ Im auf 205 °C vorgeheizten Ofen etwa 30 Minuten backen. Ofenart, Ober- und Unterhitze oder Umluft, ist unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 14,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Salz weglassen oder nur sehr sparsam verwenden, die Rinderbrühe salzarm wählen und den Kohl weich garen und klein schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kohl-gratin-zwiebel-gruyere/",
+  "totalTime": "PT45M"
+}
