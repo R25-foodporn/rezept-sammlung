@@ -651,6 +651,18 @@
       "vorrat_count": 8
     },
     {
+      "slug": "kichererbsen-erdnussbutter-cookies-dunkle-schokolade",
+      "title": "Kichererbsen-Erdnussbutter-Cookies mit dunkler Schokolade",
+      "portions": 4,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kichererbsen-erdnussbutter-cookies-dunkle-schokolade/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkichererbsen-erdnussbutter-cookies-dunkle-schokolade%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "source_json": "recipes/kichererbsen-erdnussbutter-cookies-dunkle-schokolade.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kichererbsen-erdnussbutter-cookies-dunkle-schokolade/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkichererbsen-erdnussbutter-cookies-dunkle-schokolade%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "vorrat_count": 7
+    },
+    {
       "slug": "kichererbsen-erdnussbutter-cookies",
       "title": "Kichererbsen-Erdnussbutter-Cookies",
       "portions": 12,
