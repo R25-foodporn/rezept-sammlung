@@ -1,0 +1,110 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Eier mit Wasser statt ständig in Öl braten · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Cooking Corner"
+  },
+  "description": "Drei Arten aus dem Video: pochiertes Ei im Wasserbad, gedämpfte Eier in Schälchen und gefaltetes Eierpäckchen, nach Cooking Corner",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Salz (nach Geschmack)",
+    "schwarzer Pfeffer (nach Geschmack)",
+    "Pflanzenöl (nach Bedarf)",
+    "weisse Masse zum Ausstreichen der Schälchen (im Video nicht benannt, Art und Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Art 1, pochiertes Ei im Wasserbad"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Etwas Wasser in eine Pfanne geben, ein Ei hineinschlagen und mit Deckel garen. Wassermenge und Zeit: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Das Ei mit einem Sieb herausheben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Art 2, gedämpfte Eier in Schälchen"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Wasser in eine Schüssel geben, eine weisse Masse mit einem Löffel dazugeben und Salz dazugeben, umrühren. Art der weissen Masse, Mengen und Salzmenge: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Kleine Schälchen innen mit dieser Mischung ausstreichen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Die Eier einzeln aufschlagen und das Eigelb vom Eiweiss trennen, das Eigelb beiseitelegen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Das Eiweiss in die ausgestrichenen Schälchen füllen und das Eigelb daraufsetzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Die Schälchen in eine Pfanne stellen, etwas Wasser in die Pfanne giessen, Deckel auflegen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "⏲️ Etwa 5 Minuten kochen bzw. dämpfen, laut Einblendung im Video."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "Die Eier mit einem Löffel aus den Schälchen lösen und auf Petersilie anrichten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 12,
+      "text": "Art 3, gefaltetes Eierpäckchen"
+    },
+    {
+      "@type": "HowToStep",
+      "position": 13,
+      "text": "Ein Ei aufschlagen und das Eigelb vom Eiweiss trennen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 14,
+      "text": "Etwas Pflanzenöl in einer Pfanne verteilen, Menge nach Bedarf."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 15,
+      "text": "Das Eiweiss in die Pfanne giessen und zu einem flachen Fladen stocken lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 16,
+      "text": "Das Eigelb in die Mitte setzen, den Fladen von beiden Seiten zur Mitte falten und nochmals zusammenlegen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 17,
+      "text": "Das Päckchen auf einem Salatblatt anrichten und mit schwarzem Pfeffer bestreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 18,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Salz weglassen, die Eier gut durchgaren und in kleine Stücke schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eier-mit-wasser-statt-oel/vorrat/"
+}

@@ -269,6 +269,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "eier-mit-wasser-statt-oel",
+      "title": "Eier mit Wasser statt ständig in Öl braten",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eier-mit-wasser-statt-oel/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Feier-mit-wasser-statt-oel%2F&source=web",
+      "source_json": "recipes/eier-mit-wasser-statt-oel.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/eier-mit-wasser-statt-oel/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Feier-mit-wasser-statt-oel%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "eiweiss-haehnchen-wrap",
       "title": "Eiweiss-Hähnchen-Wrap",
       "portions": "unklar",
@@ -519,6 +531,18 @@
       "vorrat_count": 5
     },
     {
+      "slug": "heidelbeer-baked-oats-chia-topping",
+      "title": "Heidelbeer-Baked-Oats mit Chia-Heidelbeer-Topping",
+      "portions": 6,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/heidelbeer-baked-oats-chia-topping/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fheidelbeer-baked-oats-chia-topping%2F&source=web&baseQuantity=6&requestedQuantity=6",
+      "source_json": "recipes/heidelbeer-baked-oats-chia-topping.json",
+      "frisch_count": 9,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/heidelbeer-baked-oats-chia-topping/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fheidelbeer-baked-oats-chia-topping%2Fvorrat%2F&source=web&baseQuantity=6&requestedQuantity=6",
+      "vorrat_count": 9
+    },
+    {
       "slug": "honig-chipotle-limetten-pulled-chicken",
       "title": "Honig-Chipotle-Limetten-Pulled-Chicken",
       "portions": 10,
@@ -709,6 +733,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/knusprige-pommes-ohne-fritteuse/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fknusprige-pommes-ohne-fritteuse%2Fvorrat%2F&source=web&baseQuantity=2&requestedQuantity=2",
       "vorrat_count": 6
+    },
+    {
+      "slug": "knusprige-reispapier-dumplings-gemuese-tofu",
+      "title": "Knusprige Reispapier-Dumplings mit Gemüse und Tofu",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/knusprige-reispapier-dumplings-gemuese-tofu/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fknusprige-reispapier-dumplings-gemuese-tofu%2F&source=web",
+      "source_json": "recipes/knusprige-reispapier-dumplings-gemuese-tofu.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/knusprige-reispapier-dumplings-gemuese-tofu/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fknusprige-reispapier-dumplings-gemuese-tofu%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
     },
     {
       "slug": "knusprige-suesskartoffel-pommes-airfryer",
@@ -943,6 +979,18 @@
       "vorrat_count": 8
     },
     {
+      "slug": "orangenkuchen-ganze-orangen-mandelmehl-honig",
+      "title": "Orangenkuchen mit ganzen gekochten Orangen, Mandelmehl und Honig",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/orangenkuchen-ganze-orangen-mandelmehl-honig/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Forangenkuchen-ganze-orangen-mandelmehl-honig%2F&source=web",
+      "source_json": "recipes/orangenkuchen-ganze-orangen-mandelmehl-honig.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/orangenkuchen-ganze-orangen-mandelmehl-honig/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Forangenkuchen-ganze-orangen-mandelmehl-honig%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
+    },
+    {
       "slug": "pekannuss-tahini-dattel-schnitten",
       "title": "Pekannuss-Tahini-Dattel-Schnitten",
       "portions": "unklar",
@@ -1144,6 +1192,18 @@
       "frisch_count": 3,
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schoko-mousse-avocado-banane-joghurt/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschoko-mousse-avocado-banane-joghurt%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
+      "slug": "selleriesalat-carmel-forest-spa",
+      "title": "Selleriesalat wie im Hotel Carmel Forest Spa",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/selleriesalat-carmel-forest-spa/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fselleriesalat-carmel-forest-spa%2F&source=web",
+      "source_json": "recipes/selleriesalat-carmel-forest-spa.json",
+      "frisch_count": 12,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/selleriesalat-carmel-forest-spa/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fselleriesalat-carmel-forest-spa%2Fvorrat%2F&source=web",
       "vorrat_count": 4
     },
     {

@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Heidelbeer-Baked-Oats mit Chia-Heidelbeer-Topping",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Wolfe"
+  },
+  "description": "Meal Prep für 6 Portionen: gebackene Haferflocken mit Banane, Eiweiss und Joghurt, dazu Heidelbeer-Chia-Topping, nach Adam Wolfe",
+  "recipeYield": "6 Portionen",
+  "recipeIngredient": [
+    "3 1/2 Tassen kernige Haferflocken (cups, Gramm nicht genannt, Quelle: rolled oats)",
+    "2  reife Bananen (236 g geschält)",
+    "2  grosse Eier",
+    "2 Tassen flüssiges Eiweiss (cups, ml nicht genannt)",
+    "2 Tassen griechischer Joghurt (fettfrei, cups, Gramm nicht genannt)",
+    "3 Tassen Heidelbeeren (cups, Gramm nicht genannt, für das Topping)",
+    "2 TL Zitronensaft (für das Topping)",
+    "1/4 Tasse zuckerfreier Vanille-Joghurt (zum Servieren, Bezug pro Portion oder gesamt unklar)",
+    "Heidelbeeren (ein paar, zum Servieren)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Ofen auf 175 °C vorheizen, Quelle: 350 °F, Umrechnung aus der Videobeschreibung. Ofenart: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Eine Auflaufform von ca. 23 x 33 cm leicht einfetten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "2 reife Bananen zerdrücken und in die Form geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "2 Eier, 2 Tassen flüssiges Eiweiss, 2 Tassen griechischen Joghurt, 3 TL Vanilleextrakt, 1 TL Zimt, 1/4 TL Salz und 1/4 Tasse kalorienfreies Süssungsmittel dazugeben und gut mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "3 1/2 Tassen Haferflocken und 2 TL Backpulver dazugeben, gründlich mischen und gleichmässig verteilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ 10 Minuten stehen lassen, damit die Haferflocken die Flüssigkeit aufsaugen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "⏲️ Offen 40 bis 50 Minuten backen, bis die Oberfläche goldbraun und die Mitte fest ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Währenddessen 3 Tassen Heidelbeeren und 2 EL Wasser in einem Topf bei mittlerer Hitze 8 bis 10 Minuten köcheln und die Beeren zerdrücken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vom Herd nehmen, 3 EL Chiasamen, 2 TL Zitronensaft, 1 TL Vanilleextrakt und 2 EL kalorienfreies Süssungsmittel einrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "⏲️ 15 Minuten eindicken lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "⏲️ Die Baked Oats 15 Minuten abkühlen lassen, das Heidelbeer-Chia-Topping darauf verstreichen und in 6 Portionen teilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 12,
+      "text": "Zum Servieren mit zuckerfreiem Vanille-Joghurt und ein paar Heidelbeeren toppen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 13,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Das Süssungsmittel weglassen, die Süsse der Banane und der Heidelbeeren reicht, und eine kleine, weiche Portion geben."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/heidelbeer-baked-oats-chia-topping/"
+}
