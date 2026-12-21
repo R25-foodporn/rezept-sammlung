@@ -1348,6 +1348,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "tuerkische-eier-cilbir-knoblauch-joghurt-nussbutter",
+      "title": "Türkische Eier (Çılbır) mit Knoblauch-Joghurt und Nussbutter",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/tuerkische-eier-cilbir-knoblauch-joghurt-nussbutter/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ftuerkische-eier-cilbir-knoblauch-joghurt-nussbutter%2F&source=web",
+      "source_json": "recipes/tuerkische-eier-cilbir-knoblauch-joghurt-nussbutter.json",
+      "frisch_count": 7,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/tuerkische-eier-cilbir-knoblauch-joghurt-nussbutter/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Ftuerkische-eier-cilbir-knoblauch-joghurt-nussbutter%2Fvorrat%2F&source=web",
+      "vorrat_count": 5
+    },
+    {
       "slug": "uebernachtpudding-cashewmilch",
       "title": "Übernachtpudding mit Cashewmilch, Kürbiskernen und Datteln",
       "portions": "unklar",

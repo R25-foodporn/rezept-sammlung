@@ -1,0 +1,66 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Türkische Eier (Çılbır) mit Knoblauch-Joghurt und Nussbutter · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "BM Caterers"
+  },
+  "description": "Pochierte Eier auf Knoblauch-Joghurt mit gewürzter Nussbutter, nach BM Caterers",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Salz (Menge unklar)",
+    "Pfeffer (Menge unklar)",
+    "Öl (kalt, Art und Menge unklar)",
+    "Kurkuma (eine Prise)",
+    "Aleppo-Chili (Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Butter erhitzen und genau beobachten, bis die Milchbestandteile Farbe bekommen und nach gerösteten Nüssen riechen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Mit Zitronensaft das Garen stoppen, die Butter schäumt dabei stark auf."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Kaltes Öl dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Gehackten Koriander, eine Prise Kurkuma und Aleppo-Chili dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Den Joghurt auf Zimmertemperatur bringen, mit Salz und Pfeffer würzen und frischen geriebenen Knoblauch dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Die Eier kalt pochieren, damit sie eine gute Form bekommen. Pochierzeit und Wassertemperatur: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Den Knoblauch-Joghurt anrichten, die pochierten Eier darauflegen und die gewürzte Nussbutter darübergiessen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Mit getoastetem Sauerteigbrot servieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Das Ei gut durchgaren, eine milde Portion ohne Aleppo-Chili, Knoblauch und Salz abzweigen und das Brot in kleine Stücke schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/tuerkische-eier-cilbir-knoblauch-joghurt-nussbutter/vorrat/"
+}
