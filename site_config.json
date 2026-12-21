@@ -221,6 +221,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "cookie-dough-shake-haferflocken-kichererbsen-blumenkohl",
+      "title": "Cookie-Dough-Shake mit Haferflocken, Kichererbsen und Blumenkohl",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cookie-dough-shake-haferflocken-kichererbsen-blumenkohl/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcookie-dough-shake-haferflocken-kichererbsen-blumenkohl%2F&source=web",
+      "source_json": "recipes/cookie-dough-shake-haferflocken-kichererbsen-blumenkohl.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cookie-dough-shake-haferflocken-kichererbsen-blumenkohl/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcookie-dough-shake-haferflocken-kichererbsen-blumenkohl%2Fvorrat%2F&source=web",
+      "vorrat_count": 6
+    },
+    {
       "slug": "cottage-cheese-wrap",
       "title": "Cottage-Cheese-Wrap",
       "portions": "unklar",
@@ -661,6 +673,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/keto-kaesekuchen-happen-airfryer/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fketo-kaesekuchen-happen-airfryer%2Fvorrat%2F&source=web&baseQuantity=12&requestedQuantity=12",
       "vorrat_count": 8
+    },
+    {
+      "slug": "keto-syrniki-quarkpfannkuchen-kokosmehl",
+      "title": "Keto-Syrniki, Quarkpfannkuchen mit Kokosmehl",
+      "portions": "6 bis 8",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/keto-syrniki-quarkpfannkuchen-kokosmehl/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fketo-syrniki-quarkpfannkuchen-kokosmehl%2F&source=web",
+      "source_json": "recipes/keto-syrniki-quarkpfannkuchen-kokosmehl.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/keto-syrniki-quarkpfannkuchen-kokosmehl/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fketo-syrniki-quarkpfannkuchen-kokosmehl%2Fvorrat%2F&source=web",
+      "vorrat_count": 9
     },
     {
       "slug": "kichererbsen-bratlinge",
@@ -1193,6 +1217,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schoko-mousse-avocado-banane-joghurt/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschoko-mousse-avocado-banane-joghurt%2Fvorrat%2F&source=web",
       "vorrat_count": 4
+    },
+    {
+      "slug": "schwarzkummel-honig",
+      "title": "Schwarzkümmel-Honig",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schwarzkummel-honig/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschwarzkummel-honig%2F&source=web",
+      "source_json": "recipes/schwarzkummel-honig.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schwarzkummel-honig/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschwarzkummel-honig%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
     },
     {
       "slug": "selleriesalat-carmel-forest-spa",

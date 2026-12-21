@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Keto-Syrniki, Quarkpfannkuchen mit Kokosmehl",
+  "author": {
+    "@type": "Person",
+    "name": "Foodtime_withanna"
+  },
+  "description": "Quarkpfannkuchen ohne Weizenmehl, mit Beerensauce und Schmand, nach Foodtime_withanna",
+  "recipeYield": "6 bis 8 Portionen",
+  "recipeIngredient": [
+    "250 g Tvorog, Quark 9 % (laut Transkript 9 % Fett)",
+    "1  Ei (Grösse M)",
+    "1 1/2 EL Butter oder Ghee (zum Braten)",
+    "100 g schwarze Johannisbeeren (gefroren, für die Beerensauce)",
+    "Schmand (dazu, Menge nicht genannt)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Tvorog mit einem Löffel durch ein feines Sieb drücken. Je trockener, desto besser halten die Syrniki."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Mit Ei, Erythrit, Vanille und Salz verrühren, dann das Kokosmehl unterheben. Behutsam mischen, nicht wild rühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "⏲️ Den Teig mindestens 10 Minuten im Kühlschrank quellen lassen. Ist er noch zu weich, teelöffelweise Kokosmehl ergänzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Erst kurz vor dem Formen Natron und Apfelessig unterrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Mit feuchten Händen kleine Taler formen, etwa 1,5 cm dick, und rundum in Kokosmehl wenden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ In Butter oder Ghee bei mittlerer bis niedriger Hitze pro Seite 3 bis 4 Minuten goldbraun braten. Erst wenden, wenn sich die Unterseite löst."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "⏲️ Dann mit Deckel bei kleiner Hitze 2 Minuten ziehen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Sauce: Die Beeren mit Erythrit erhitzen, bis sie zerfallen. Gelatine einrühren und kurz abkühlen lassen, dann wird die Sauce schön dick. Ob die Gelatine vorher eingeweicht wird: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Herd ausstellen und die Syrniki mit kaltem Schmand und warmer Beerensauce servieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "Tipp laut Quelle: Der Teig muss kalt sein, sonst fallen die Syrniki leicht auseinander."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Die puren Syrniki ohne Sauce und ohne Erythrit geben, gut durchbraten und in kleine Stücke schneiden. Salz sparsam verwenden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/keto-syrniki-quarkpfannkuchen-kokosmehl/"
+}

@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Schwarzkümmel-Honig",
+  "author": {
+    "@type": "Person",
+    "name": "Gymperium_"
+  },
+  "description": "Roher Honig mit gemahlenem Schwarzkümmel, 40 Tage gereift, nach Gymperium_",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Zitrone (optional, für die Verwendung in warmem Wasser, Menge nicht genannt)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Schwarzkümmelsamen fein mahlen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Den gemahlenen Schwarzkümmel mit rohem Bio-Honig im Verhältnis von etwa 1 Teil Schwarzkümmel zu 9 Teilen Honig mischen. Zu viele Samen machen die Mischung bitter. Ob das Verhältnis nach Gewicht oder Volumen gilt: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "In ein sauberes Glas füllen. Glasgrösse und Gesamtmenge: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "⏲️ Das Glas 40 Tage kühl und dunkel ruhen lassen. Danach ist die Mischung laut Video gleichmässig, dunkel und dick."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Verwendung laut Video: 1 TL pro Portion, auf Brot, im Joghurt oder in warmem, nicht heissem Wasser mit Zitrone. Erst einrühren, wenn die Hitze nachgelassen hat. Passt laut Video auch zu würzigem Käse, Fladenbrot oder Ofengemüse."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Honig nur sparsam geben, weil er viel Zucker enthält, und wegen des scharfen, leicht bitteren Schwarzkümmelgeschmacks nur wenig davon verwenden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schwarzkummel-honig/"
+}
