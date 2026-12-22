@@ -245,6 +245,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "chili-erdnuss-nudeln-10-minuten",
+      "title": "Chili-Erdnuss-Nudeln in 10 Minuten",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/chili-erdnuss-nudeln-10-minuten/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fchili-erdnuss-nudeln-10-minuten%2F&source=web",
+      "source_json": "recipes/chili-erdnuss-nudeln-10-minuten.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/chili-erdnuss-nudeln-10-minuten/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fchili-erdnuss-nudeln-10-minuten%2Fvorrat%2F&source=web",
+      "vorrat_count": 10
+    },
+    {
       "slug": "cookie-dough-shake-haferflocken-kichererbsen-blumenkohl",
       "title": "Cookie-Dough-Shake mit Haferflocken, Kichererbsen und Blumenkohl",
       "portions": "unklar",
