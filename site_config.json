@@ -209,6 +209,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "brokkoli-ei-auflauf-mozzarella-tomaten",
+      "title": "Brokkoli-Ei-Auflauf mit Mozzarella und Tomaten",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/brokkoli-ei-auflauf-mozzarella-tomaten/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fbrokkoli-ei-auflauf-mozzarella-tomaten%2F&source=web",
+      "source_json": "recipes/brokkoli-ei-auflauf-mozzarella-tomaten.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/brokkoli-ei-auflauf-mozzarella-tomaten/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fbrokkoli-ei-auflauf-mozzarella-tomaten%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
+    },
+    {
       "slug": "brokkoli-quiche-ohne-teig",
       "title": "Brokkoli-Quiche ohne Teig",
       "portions": "unklar",
