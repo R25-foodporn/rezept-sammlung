@@ -122,6 +122,18 @@
       "vorrat_count": 3
     },
     {
+      "slug": "apfel-hafer-muffins-zimt",
+      "title": "Apfel-Hafer-Muffins mit Zimt",
+      "portions": 8,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/apfel-hafer-muffins-zimt/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fapfel-hafer-muffins-zimt%2F&source=web&baseQuantity=8&requestedQuantity=8",
+      "source_json": "recipes/apfel-hafer-muffins-zimt.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/apfel-hafer-muffins-zimt/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fapfel-hafer-muffins-zimt%2Fvorrat%2F&source=web&baseQuantity=8&requestedQuantity=8",
+      "vorrat_count": 3
+    },
+    {
       "slug": "apfel-rucola-walnuss-salat-ziegenkaese",
       "title": "Apfel-Rucola-Walnuss-Salat mit Cranberrys und Ziegenkäse",
       "portions": "4 bis 6",
