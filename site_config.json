@@ -173,6 +173,18 @@
       "vorrat_count": 5
     },
     {
+      "slug": "bienenstich-kuechlein-blaetterteig",
+      "title": "Bienenstich-Küchlein aus Blätterteig",
+      "portions": 12,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/bienenstich-kuechlein-blaetterteig/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fbienenstich-kuechlein-blaetterteig%2F&source=web&baseQuantity=12&requestedQuantity=12",
+      "source_json": "recipes/bienenstich-kuechlein-blaetterteig.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/bienenstich-kuechlein-blaetterteig/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fbienenstich-kuechlein-blaetterteig%2Fvorrat%2F&source=web&baseQuantity=12&requestedQuantity=12",
+      "vorrat_count": 5
+    },
+    {
       "slug": "bienenstich-ohne-reue-glutenfrei",
       "title": "Bienenstich ohne Reue",
       "portions": 3,
@@ -255,6 +267,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/couscoussalat-pfannengemuese/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcouscoussalat-pfannengemuese%2Fvorrat%2F&source=web&baseQuantity=6&requestedQuantity=6",
       "vorrat_count": 8
+    },
+    {
+      "slug": "cremige-knoblauch-pasta-confit-knoblauch",
+      "title": "Cremige Knoblauch-Pasta mit Confit-Knoblauch",
+      "portions": 3,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cremige-knoblauch-pasta-confit-knoblauch/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcremige-knoblauch-pasta-confit-knoblauch%2F&source=web&baseQuantity=3&requestedQuantity=3",
+      "source_json": "recipes/cremige-knoblauch-pasta-confit-knoblauch.json",
+      "frisch_count": 7,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/cremige-knoblauch-pasta-confit-knoblauch/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fcremige-knoblauch-pasta-confit-knoblauch%2Fvorrat%2F&source=web&baseQuantity=3&requestedQuantity=3",
+      "vorrat_count": 5
     },
     {
       "slug": "crispy-smashed-potatoes",
@@ -477,6 +501,18 @@
       "geraete": [
         "siemens_home_connect"
       ]
+    },
+    {
+      "slug": "goldene-kichererbsen-blumenkohl-suppe-geroesteter-reis",
+      "title": "Goldene Kichererbsen-Blumenkohl-Suppe mit geröstetem Reis",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/goldene-kichererbsen-blumenkohl-suppe-geroesteter-reis/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgoldene-kichererbsen-blumenkohl-suppe-geroesteter-reis%2F&source=web",
+      "source_json": "recipes/goldene-kichererbsen-blumenkohl-suppe-geroesteter-reis.json",
+      "frisch_count": 8,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/goldene-kichererbsen-blumenkohl-suppe-geroesteter-reis/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fgoldene-kichererbsen-blumenkohl-suppe-geroesteter-reis%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
     },
     {
       "slug": "griessbrei-kleinkind",
@@ -903,6 +939,18 @@
       "vorrat_count": 1
     },
     {
+      "slug": "magnum-glace-banane-joghurt-erdnussbutter",
+      "title": "Magnum-artige Glace mit Banane, Joghurt und Erdnussbutter",
+      "portions": 4,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/magnum-glace-banane-joghurt-erdnussbutter/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmagnum-glace-banane-joghurt-erdnussbutter%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "source_json": "recipes/magnum-glace-banane-joghurt-erdnussbutter.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/magnum-glace-banane-joghurt-erdnussbutter/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmagnum-glace-banane-joghurt-erdnussbutter%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "vorrat_count": 4
+    },
+    {
       "slug": "mega-protein-eis",
       "title": "Mega-Protein-Eis",
       "portions": 1,
@@ -941,6 +989,30 @@
         "monsieur_cuisine",
         "siemens_home_connect"
       ]
+    },
+    {
+      "slug": "mini-hasselback-kartoffeln-knoblauch-kraeuterbutter",
+      "title": "Mini-Hasselback-Kartoffeln mit Knoblauch-Kräuterbutter",
+      "portions": 4,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mini-hasselback-kartoffeln-knoblauch-kraeuterbutter/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmini-hasselback-kartoffeln-knoblauch-kraeuterbutter%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "source_json": "recipes/mini-hasselback-kartoffeln-knoblauch-kraeuterbutter.json",
+      "frisch_count": 8,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mini-hasselback-kartoffeln-knoblauch-kraeuterbutter/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmini-hasselback-kartoffeln-knoblauch-kraeuterbutter%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "vorrat_count": 8
+    },
+    {
+      "slug": "nussig-fruchtige-haferkekse",
+      "title": "Nussig-fruchtige Haferkekse",
+      "portions": 10,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/nussig-fruchtige-haferkekse/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fnussig-fruchtige-haferkekse%2F&source=web&baseQuantity=10&requestedQuantity=10",
+      "source_json": "recipes/nussig-fruchtige-haferkekse.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/nussig-fruchtige-haferkekse/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fnussig-fruchtige-haferkekse%2Fvorrat%2F&source=web&baseQuantity=10&requestedQuantity=10",
+      "vorrat_count": 8
     },
     {
       "slug": "ofen-blumenkohl-joghurt-senf-dip",
@@ -1073,6 +1145,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pizzatasche-haehnchenhack/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpizzatasche-haehnchenhack%2Fvorrat%2F&source=web",
       "vorrat_count": 8
+    },
+    {
+      "slug": "poulet-haeppchen-reispapier-spicy-mayo",
+      "title": "Poulet-Häppchen im Reispapier mit Spicy Mayo",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/poulet-haeppchen-reispapier-spicy-mayo/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpoulet-haeppchen-reispapier-spicy-mayo%2F&source=web",
+      "source_json": "recipes/poulet-haeppchen-reispapier-spicy-mayo.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/poulet-haeppchen-reispapier-spicy-mayo/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpoulet-haeppchen-reispapier-spicy-mayo%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
     },
     {
       "slug": "protein-bolognese-fuer-kinder",
@@ -1265,6 +1349,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/siebenbuergisches-sauerkraut-fass/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsiebenbuergisches-sauerkraut-fass%2Fvorrat%2F&source=web",
       "vorrat_count": 6
+    },
+    {
+      "slug": "snickers-overnight-oats",
+      "title": "Snickers-Overnight-Oats",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/snickers-overnight-oats/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsnickers-overnight-oats%2F&source=web",
+      "source_json": "recipes/snickers-overnight-oats.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/snickers-overnight-oats/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsnickers-overnight-oats%2Fvorrat%2F&source=web",
+      "vorrat_count": 8
     },
     {
       "slug": "spaghetti-aglio-e-olio",

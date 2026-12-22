@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Goldene Kichererbsen-Blumenkohl-Suppe mit geröstetem Reis · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Brita Cooks"
+  },
+  "description": "Suppe mit im Ofen geröstetem Blumenkohl und Kichererbsen und im Topf geröstetem Reis, nach Brita Cooks",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "unklar  Reis (Sorte unklar)",
+    "unklar  Olivenöl",
+    "unklar  Kurkuma",
+    "unklar  Koriander, gemahlen (im Transkript coriander, vermutlich gemahlener Koriander)",
+    "unklar  Salz",
+    "unklar  Chiliflocken",
+    "unklar  Gemüsebouillon"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Blumenkohl und Kichererbsen mit Olivenöl beträufeln, mit Kurkuma, Koriander und etwas Salz würzen. Mengen: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Im Ofen bei 450 °F, ca. 230 °C, eigene Umrechnung, rösten, bis sie goldbraun sind. Ofendauer: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "In der Zwischenzeit eine Zwiebel in etwas Olivenöl andünsten, den in Scheiben geschnittenen Knoblauch dazugeben, dann etwas mehr Kurkuma, Salz und Chiliflocken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Den Reis dazugeben und einige Minuten rösten, bis er goldbraun ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Eine weitere Dose Kichererbsen und die Gemüsebouillon dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Köcheln, bis der Reis weich ist, danach den grössten Teil des gerösteten Blumenkohls dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Zum Schluss mit Zitronensaft abschmecken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Mit dem restlichen gerösteten Blumenkohl, den knusprigen Kichererbsen, frischen Kräutern, Feta und Olivenöl garnieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Pürieren oder fein zerteilen, Chiliflocken weglassen und auf den Salzgehalt von Feta und Bouillon achten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/goldene-kichererbsen-blumenkohl-suppe-geroesteter-reis/vorrat/"
+}

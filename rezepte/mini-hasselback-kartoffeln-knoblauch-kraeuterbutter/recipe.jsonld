@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mini-Hasselback-Kartoffeln mit Knoblauch-Kräuterbutter",
+  "author": {
+    "@type": "Person",
+    "name": "Ahmad Noori"
+  },
+  "description": "Knusprig geröstete kleine Kartoffeln mit geröstetem Knoblauch in veganer Kräuterbutter, nach Ahmad Noori",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+    "2 lb Kleine festkochende Kartoffeln (ca. 900 g, eigene Umrechnung, etwa 2,5 bis 4 cm Durchmesser, geschrubbt)",
+    "1  Knoblauchknolle (mittelgross)",
+    "1/4 Tasse Vegane Butter (weich, cup, Gramm nicht genannt)",
+    "2 EL Petersilie, frisch, fein gehackt",
+    "1/4 Tasse Veganer Parmesan, fein gerieben (zum Abschluss)",
+    "3/4 Tasse Veganer Joghurt, dick, nature, ungesüsst (optional, für den Dip)",
+    "1 TL Zitronensaft (optional, für den Dip, plus mehr nach Geschmack)",
+    "1 EL Schnittlauch, frisch, fein gehackt (optional, für den Dip)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Ofen auf 220 °C Ober-/Unterhitze, 200 °C Umluft, vorheizen. Ein grosses Metallblech mit Backpapier auslegen. Leicht gesalzenes Wasser zum Kochen bringen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Jede Kartoffel quer im Abstand von 2 bis 3 mm einschneiden, unten etwa 6 mm ganz lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "⏲️ Die Kartoffeln 5 bis 7 Minuten sanft köcheln, bis die äusseren Ränder weich werden, die Mitte aber fest bleibt. Herausheben und 5 Minuten im Sieb abdampfen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die Spitze der Knoblauchknolle abschneiden, mit 1 TL des abgemessenen Öls beträufeln und in Folie wickeln. Die trockenen Kartoffeln mit dem restlichen Öl, Paprika, Knoblauchpulver, Salz und Pfeffer überziehen. Mit der Schnittseite nach oben auf das Blech legen, das Knoblauchpäckchen daneben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "⏲️ 35 bis 45 Minuten rösten, ab 30 Minuten kontrollieren. Nach etwa 20 Minuten die Oberseiten mit Öl vom Blech bestreichen und das Blech drehen. Den Knoblauch herausnehmen, sobald er ganz weich ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Den Knoblauch etwas abkühlen lassen, die Zehen herausdrücken und zerdrücken. Mit der weichen veganen Butter, Petersilie, Oregano, Thymian und optional Chiliflocken verrühren. Vor dem Salzen probieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Für den optionalen Dip Joghurt, Zitronensaft und Schnittlauch mischen, würzen und kühl stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Die heissen Kartoffeln mit der Knoblauchbutter bestreichen, sodass sie zwischen die Scheiben läuft. Mit veganem Parmesan bestreuen und mit dem Dip servieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Die Kartoffeln in Stücke teilen, Chiliflocken weglassen und auf den Salzgehalt achten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mini-hasselback-kartoffeln-knoblauch-kraeuterbutter/"
+}

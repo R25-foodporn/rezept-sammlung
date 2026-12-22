@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Poulet-Häppchen im Reispapier mit Spicy Mayo",
+  "author": {
+    "@type": "Person",
+    "name": "One Happy Bite"
+  },
+  "description": "Knusprige Häppchen aus Poulet-Hackfleisch im Reispapier aus der Heissluftfritteuse, nach One Happy Bite",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 lb Poulet-Hackfleisch (ca. 450 g, eigene Umrechnung)",
+    "1  Ei (gross)",
+    "4  Knoblauchzehen (gehackt)",
+    "1 TL Ingwer, frisch (gerieben)",
+    "2  Frühlingszwiebeln (geschnitten)",
+    "2 bis 3 Blätter Reispapier"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Poulet-Hackfleisch, Ei, Knoblauch, Ingwer, Frühlingszwiebeln, Sesamöl, Sojasauce, Poulet-Gewürzpulver und weissen Pfeffer in einer Schüssel gut vermischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Ein flaches Gefäss mit warmem Wasser füllen. Ein Reispapierblatt kurz eintauchen, bis es weich ist. Nicht zu lange einweichen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Das weiche Reispapier hinlegen, eine dünne Schicht Füllung auf die untere Hälfte geben und fest wie eine Frühlingsrolle einrollen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die Rolle mit der Küchenschere in kleine, mundgerechte Stücke schneiden und ohne Gedränge in den Korb der Heissluftfritteuse legen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die Stücke leicht mit Kochspray besprühen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ Bei 375 °F, ca. 190 °C, 10 bis 12 Minuten garen, bis sie goldbraun und knusprig sind und das Poulet eine Kerntemperatur von 74 °C hat. Laut Transkript ca. 10 Minuten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Für die Spicy Mayo Kewpie-Mayonnaise mit Sriracha nach Geschmack mischen. Heiss mit der Spicy Mayo servieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Die Stücke klein schneiden, Sriracha weglassen und auf den Salzgehalt von Sojasauce und Gewürzpulver achten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/poulet-haeppchen-reispapier-spicy-mayo/"
+}

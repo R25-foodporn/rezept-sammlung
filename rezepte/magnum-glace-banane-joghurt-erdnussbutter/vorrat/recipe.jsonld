@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Magnum-artige Glace mit Banane, Joghurt und Erdnussbutter · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "NoraDora"
+  },
+  "description": "Glace am Stiel aus Banane, griechischem Joghurt und Erdnussbutter mit Schokoladen-Mandel-Überzug, nach NoraDora",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+    "2 EL Erdnussbutter (laut Transkript, ein Zuschauerkommentar nennt 3 EL)",
+    "1 1/2 Tafeln Dunkle Schokolade (Tafelgrösse unklar)",
+    "1 TL Kokosöl",
+    "unklar  Mandeln, gehackt (Menge nicht angegeben)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Eine reife Banane zerdrücken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "3/4 Tasse griechischen Joghurt mit der Banane mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "2 EL Erdnussbutter dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Alles verrühren und glatt pürieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "In Glaceförmchen füllen, ergibt 4 Stück, und die Stiele einsetzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ 4 Stunden tiefkühlen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Aus den Förmchen lösen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "1 1/2 Tafeln dunkle Schokolade mit 1 TL Kokosöl schmelzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Die gehackten Mandeln unter die geschmolzene Schokolade mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "Die Glace in die Schokolade tauchen oder damit überziehen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "⏲️ Weitere 30 Minuten tiefkühlen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 12,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Wegen Nüssen und dunkler Schokolade nur eine kleine Menge ohne Mandeln oder gar nicht geben und auf eine Nussallergie achten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/magnum-glace-banane-joghurt-erdnussbutter/vorrat/"
+}

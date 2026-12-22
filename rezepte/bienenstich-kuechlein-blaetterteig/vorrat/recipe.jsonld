@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Bienenstich-Küchlein aus Blätterteig · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "IAMYOURFOOD"
+  },
+  "description": "Blätterteig-Küchlein mit Mandelblättchen und Vanille-Mascarpone-Creme, nach IAMYOURFOOD",
+  "recipeYield": "12 Portionen",
+  "recipeIngredient": [
+    "unklar  Mandelblättchen (Menge nicht angegeben)",
+    "1 Päckchen Vanille Paradise Creme, Dr. Oetker (Packungsgrösse unklar)",
+    "1 Päckchen Sahnesteif",
+    "1 Päckchen Vanillezucker (im Video Tonka-Vanillezucker)",
+    "unklar  Puderzucker (zum Bestäuben)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Backofen auf 200 °C Ober-/Unterhitze vorheizen. Ein Backblech mit Backpapier auslegen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Blätterteigrollen ausrollen, zusammenklappen, leicht andrücken und mit einem runden Ausstecher oder Glas 12 Kreise ausstechen. Auf das Blech legen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Das Eigelb verquirlen und die Teigkreise damit bestreichen. Die Mandelblättchen dünn und gleichmässig darauf verteilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "⏲️ Ca. 15 Minuten goldbraun backen, danach vollständig auskühlen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die kalte Milch mit dem Paradise-Creme-Pulver ca. 3 Minuten cremig aufschlagen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "In einer separaten Schüssel Mascarpone, Sahne, Sahnesteif und Vanillezucker aufschlagen, bis eine feste, cremige Masse entsteht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Die Paradise Creme vorsichtig und nur kurz unter die Mascarponecreme rühren. Tipp der Quelle: in einen Spritzbeutel füllen und kurz kalt stellen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Die ausgekühlten Küchlein waagerecht vorsichtig halbieren und den Deckel abnehmen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Die Oberseiten leicht mit Puderzucker bestäuben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "Die Creme auf die Unterseite spritzen und den Deckel aufsetzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Die Mandelblättchen weglassen oder fein mahlen und nur ein kleines Stück geben."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/bienenstich-kuechlein-blaetterteig/vorrat/"
+}

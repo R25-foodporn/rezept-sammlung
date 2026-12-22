@@ -1,0 +1,59 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Nussig-fruchtige Haferkekse · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "doc felix"
+  },
+  "description": "Kekse aus Haferflocken, Skyr, Apfel, Nüssen und Aprikosen, nach doc felix",
+  "recipeYield": "10 Portionen",
+  "recipeIngredient": [
+    "150 g Haferflocken (im Video Köllnflocken)",
+    "100 g Dinkelvollkornmehl",
+    "40 g Vanille-Proteinpulver",
+    "40 g Nüsse, gehackt (Nussart unklar)",
+    "1 TL Backpulver",
+    "Zimt (nach Geschmack)",
+    "Vanille (nach Geschmack)",
+    "1 Prise Salz"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Haferflocken, Mehl, Proteinpulver und Backpulver vermengen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Skyr, Ei, geriebenen Apfel, Zimt, Vanille und Salz dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die gehackten Nüsse und die klein geschnittenen Aprikosen unterheben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Mit leicht angefeuchteten Händen zehn Kekse formen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "⏲️ Bei 180 °C etwa 18 bis 22 Minuten backen. Ofenart: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Am besten noch leicht warm geniessen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Wegen der Nüsse die Nüsse fein mahlen oder weglassen und weiche Stücke geben."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/nussig-fruchtige-haferkekse/vorrat/"
+}
