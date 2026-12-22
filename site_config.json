@@ -1003,6 +1003,18 @@
       "vorrat_count": 8
     },
     {
+      "slug": "mush-bowl-kuerbis-poulet-hackfleisch-avocado",
+      "title": "Mush Bowl mit Kürbis, Poulet-Hackfleisch und Avocado",
+      "portions": 2,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mush-bowl-kuerbis-poulet-hackfleisch-avocado/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmush-bowl-kuerbis-poulet-hackfleisch-avocado%2F&source=web&baseQuantity=2&requestedQuantity=2",
+      "source_json": "recipes/mush-bowl-kuerbis-poulet-hackfleisch-avocado.json",
+      "frisch_count": 7,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mush-bowl-kuerbis-poulet-hackfleisch-avocado/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmush-bowl-kuerbis-poulet-hackfleisch-avocado%2Fvorrat%2F&source=web&baseQuantity=2&requestedQuantity=2",
+      "vorrat_count": 5
+    },
+    {
       "slug": "nussig-fruchtige-haferkekse",
       "title": "Nussig-fruchtige Haferkekse",
       "portions": 10,
@@ -1171,6 +1183,18 @@
       "vorrat_count": 5
     },
     {
+      "slug": "protein-eis-selbst-gemacht-podx",
+      "title": "Protein-Eis selbst gemacht",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-eis-selbst-gemacht-podx/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fprotein-eis-selbst-gemacht-podx%2F&source=web",
+      "source_json": "recipes/protein-eis-selbst-gemacht-podx.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-eis-selbst-gemacht-podx/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fprotein-eis-selbst-gemacht-podx%2Fvorrat%2F&source=web",
+      "vorrat_count": 2
+    },
+    {
       "slug": "protein-linsen-shakshuka-berglinsen",
       "title": "Protein-Linsen-Shakshuka mit Berglinsen",
       "portions": "unklar",
@@ -1277,6 +1301,18 @@
       "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/rumpsteak-10-sekunden-trick/vorrat/",
       "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Frumpsteak-10-sekunden-trick%2Fvorrat%2F&source=web",
       "vorrat_count": 4
+    },
+    {
+      "slug": "salzzitronen-eingelegt",
+      "title": "Salzzitronen",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/salzzitronen-eingelegt/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsalzzitronen-eingelegt%2F&source=web",
+      "source_json": "recipes/salzzitronen-eingelegt.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/salzzitronen-eingelegt/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fsalzzitronen-eingelegt%2Fvorrat%2F&source=web",
+      "vorrat_count": 1
     },
     {
       "slug": "scharfe-poulet-nudelglaeser",

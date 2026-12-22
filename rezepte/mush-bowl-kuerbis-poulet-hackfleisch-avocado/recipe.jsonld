@@ -1,0 +1,63 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Mush Bowl mit Kürbis, Poulet-Hackfleisch und Avocado",
+  "author": {
+    "@type": "Person",
+    "name": "Madelaine Rascan"
+  },
+  "description": "Grosse Bowl mit Kürbis, Gemüse, Poulet-Hackfleisch, Avocado und griechischem Joghurt, nach Madelaine Rascan",
+  "recipeYield": "2 Portionen",
+  "recipeIngredient": [
+    "unklar  Blattsalat oder Greens (optional, als Basis)",
+    "unklar  Kürbis (squash, Zubereitung unklar)",
+    "unklar  Peperoni (zusätzlich, optional)",
+    "unklar  Zwiebeln (zusätzlich, optional)",
+    "unklar  Poulet-Hackfleisch (ein Paket, Paketgrösse unklar, Alternative Truthahnbrust-Hackfleisch oder extra mageres Rindshackfleisch)",
+    "unklar  Avocado (Alternative Parmesan oder anderer Käse)",
+    "unklar  Griechischer Joghurt (ein Klecks, Alternative Hüttenkäse)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Eine grosse Schüssel nehmen, optional Greens als Basis hineinlegen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Kürbis dazugeben, optional mit Peperoni, Zwiebeln oder anderem Gemüse."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Das Poulet-Hackfleisch mit Zwiebelpulver, Knoblauchpulver und Salz in der Pfanne braten und die Hälfte dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Avocado oder eine andere Fettquelle dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Einen Klecks griechischen Joghurt oder Hüttenkäse dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Scharfe Sauce und etwas Salz darübergeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Alles mischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Alles fein zerkleinern, die scharfe Sauce weglassen und Salz sparsam verwenden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/mush-bowl-kuerbis-poulet-hackfleisch-avocado/"
+}

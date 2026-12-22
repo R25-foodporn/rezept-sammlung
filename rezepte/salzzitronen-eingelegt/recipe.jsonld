@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Salzzitronen",
+  "author": {
+    "@type": "Person",
+    "name": "Torsten Kluske"
+  },
+  "description": "Eingelegte Zitronen in Achteln mit 25 Prozent Salz, nach Torsten Kluske",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1 kg Zitronen"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Zitronen mit kochendem Wasser übergiessen, damit sie im Glas nicht fermentieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Zitronen abtrocknen und in Achtel schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die Zitronen wiegen, im Video ca. 1 kg, und 25 Prozent Salz dazugeben, also 250 g."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Alles gut durchmischen und in ein sauberes Glas füllen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die Zitronen etwas zusammendrücken, damit sich genug Saft bildet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ Nach 3 Wochen Reifezeit sind sie einsatzbereit."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Ein Achtel herausnehmen, das Innere entfernen und die Schale in feine Würfel schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Die Salzzitronenschale zu Gerichten geben, denen ein bisschen Pep fehlt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Wegen des vielen Salzes nicht geben oder nur sehr sparsam und vorher abgespült."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/salzzitronen-eingelegt/"
+}

@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Protein-Eis selbst gemacht · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "PodX"
+  },
+  "description": "Eis aus Proteinpulver, Eis und Obst mit Xanthan, gemixt, nach PodX",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "unklar  Proteinpulver (Sorte nicht genannt)",
+    "unklar  Xanthan"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Proteinpulver, Eis und Obst zusammengeben. Mengen: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Etwas Xanthan dazugeben, damit die Masse richtig dickflüssig wird."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Mixen. Ob vorher oder nachher eingefroren wird: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Proteinpulver ist für Kleinkinder nicht nötig, nur eine kleine Menge ohne Proteinpulver geben, falls überhaupt."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/protein-eis-selbst-gemacht-podx/vorrat/"
+}
