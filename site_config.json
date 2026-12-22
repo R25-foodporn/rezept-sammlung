@@ -1171,6 +1171,18 @@
       "vorrat_count": 8
     },
     {
+      "slug": "poulet-calzone-spinat-huettenkaese",
+      "title": "Bodybuilder-Calzone aus Poulet mit Spinat-Hüttenkäse-Füllung",
+      "portions": 1,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/poulet-calzone-spinat-huettenkaese/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpoulet-calzone-spinat-huettenkaese%2F&source=web&baseQuantity=1&requestedQuantity=1",
+      "source_json": "recipes/poulet-calzone-spinat-huettenkaese.json",
+      "frisch_count": 7,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/poulet-calzone-spinat-huettenkaese/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpoulet-calzone-spinat-huettenkaese%2Fvorrat%2F&source=web&baseQuantity=1&requestedQuantity=1",
+      "vorrat_count": 6
+    },
+    {
       "slug": "poulet-haeppchen-reispapier-spicy-mayo",
       "title": "Poulet-Häppchen im Reispapier mit Spicy Mayo",
       "portions": "unklar",
