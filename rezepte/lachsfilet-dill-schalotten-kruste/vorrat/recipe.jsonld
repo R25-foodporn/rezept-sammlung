@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Lachsfilet aus dem Ofen mit Dill-Schalotten-Kruste und Zitronen-Dill-Salat · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Hannes Arendholz"
+  },
+  "description": "Lachsfilet mit Kruste aus Paniermehl, Schalotte und Dill, dazu Zitronen-Dill-Salat, nach Hannes Arendholz",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Paniermehl (Menge unklar)",
+    "ein Schuss  Olivenöl (für den Salat)",
+    "Salz (Menge unklar)",
+    "Pfeffer (Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Das Lachsfilet halbieren, auf ein Backblech legen und den Ofen auf 160 °C stellen. Ofenart: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Schale der Bio-Zitrone in eine Schüssel reiben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Das Ei dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die Dillstängel klein schneiden und zum Ei geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die Schalotte längs in Streifen schneiden und ebenfalls in die Schüssel geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Ein kleines Stück Butter, Salz, Pfeffer und Paniermehl dazugeben und alles zu einer Masse verkneten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Die Masse auf den Lachsfilets verteilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "⏲️ Bei 160 °C 15 Minuten im Ofen backen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Die Zitrone schälen, das Messer entlang der weissen Haut führen, damit die Frucht rund bleibt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "Die Zitronenfilets herauslösen, das restliche Fruchtfleisch auspressen und die Kerne entfernen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 11,
+      "text": "Den Dill grob hacken, zur Zitrone geben und einen Schuss Olivenöl dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 12,
+      "text": "Den Lachs mit dem Zitronen-Dill-Salat servieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 13,
+      "text": "Vorschlag für Martin (13 Monate), nicht aus der Quelle: Den Fisch gut durchgaren, Gräten entfernen, klein schneiden und sparsam salzen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lachsfilet-dill-schalotten-kruste/vorrat/",
+  "cookTime": "PT15M"
+}

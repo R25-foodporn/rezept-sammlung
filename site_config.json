@@ -939,6 +939,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "lachsfilet-dill-schalotten-kruste",
+      "title": "Lachsfilet aus dem Ofen mit Dill-Schalotten-Kruste und Zitronen-Dill-Salat",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lachsfilet-dill-schalotten-kruste/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Flachsfilet-dill-schalotten-kruste%2F&source=web",
+      "source_json": "recipes/lachsfilet-dill-schalotten-kruste.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/lachsfilet-dill-schalotten-kruste/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Flachsfilet-dill-schalotten-kruste%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "lebkuchen-pancakes",
       "title": "Lebkuchen-Pancakes",
       "portions": "unklar",
