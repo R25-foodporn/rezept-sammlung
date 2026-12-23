@@ -1171,6 +1171,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "pfefferbroetchen-hackfleisch-kaese",
+      "title": "Pfefferbrötchen mit Hackfleisch, Paprika und Käse aus der Heissluftfritteuse",
+      "portions": 6,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pfefferbroetchen-hackfleisch-kaese/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpfefferbroetchen-hackfleisch-kaese%2F&source=web&baseQuantity=6&requestedQuantity=6",
+      "source_json": "recipes/pfefferbroetchen-hackfleisch-kaese.json",
+      "frisch_count": 12,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pfefferbroetchen-hackfleisch-kaese/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fpfefferbroetchen-hackfleisch-kaese%2Fvorrat%2F&source=web&baseQuantity=6&requestedQuantity=6",
+      "vorrat_count": 5
+    },
+    {
       "slug": "pflanzliche-lasagne",
       "title": "Pflanzliche Lasagne zum Einfrieren",
       "portions": 6,
