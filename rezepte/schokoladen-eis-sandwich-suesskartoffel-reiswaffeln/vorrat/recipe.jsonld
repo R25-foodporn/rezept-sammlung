@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Schokoladen-Eis-Sandwich mit Süsskartoffel und Reiswaffeln · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Broccoli Mum"
+  },
+  "description": "Veganes Schokoladen-Eis aus gebackener Süsskartoffel, im Ninja Creami, zwischen zwei kleinen Reiswaffeln, nach Broccoli Mum",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Kakaopulver (Menge unklar, auch für die Sauce)",
+    "Vanille (Menge unklar, Form unklar)",
+    "Ahornsirup (etwas, Menge unklar, auch für die Sauce)",
+    "eine grosszügige Prise  Salz",
+    "ein paar  kleine Reiswaffeln (für ein Sandwich zwei)",
+    "Schokoladenstückchen (optional, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Süsskartoffel im Ofen backen, bis sie richtig weich ist. Backzeit und Temperatur: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die gebackene Süsskartoffel glatt zerdrücken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Sojamilch, Kakaopulver, Vanille, etwas Ahornsirup und eine grosszügige Prise Salz untermischen, bis alles gut verbunden ist. Mengen: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Optional hier aufhören: Die Masse ist laut Transkript auch als Schokoladenpudding gut."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Deckel drauf und die Masse über Nacht im Ninja-Creami-Behälter einfrieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Am nächsten Tag auf der Einstellung Ice Cream verarbeiten. Wenn die Masse pulvrig wirkt, einen Schuss Sojamilch in die Mitte geben und nochmals drehen, bis sie glatt und cremig ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Nach Belieben Schokoladenstückchen untermischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Für die Schokoladensauce Kakaopulver und Ahornsirup glatt verrühren. Mengen: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Das Eis auf eine kleine Reiswaffel geben, mit der Schokoladensauce beträufeln, eine zweite Reiswaffel darauflegen und leicht andrücken."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 10,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Reiswaffeln können hart sein, klein brechen oder das Eis ohne Waffel geben. Ahornsirup sparsam verwenden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladen-eis-sandwich-suesskartoffel-reiswaffeln/vorrat/"
+}

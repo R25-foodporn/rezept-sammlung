@@ -1411,6 +1411,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "schokoladen-eis-sandwich-suesskartoffel-reiswaffeln",
+      "title": "Schokoladen-Eis-Sandwich mit Süsskartoffel und Reiswaffeln",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladen-eis-sandwich-suesskartoffel-reiswaffeln/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschokoladen-eis-sandwich-suesskartoffel-reiswaffeln%2F&source=web",
+      "source_json": "recipes/schokoladen-eis-sandwich-suesskartoffel-reiswaffeln.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladen-eis-sandwich-suesskartoffel-reiswaffeln/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschokoladen-eis-sandwich-suesskartoffel-reiswaffeln%2Fvorrat%2F&source=web",
+      "vorrat_count": 6
+    },
+    {
       "slug": "schokoladen-lava-cake-huettenkaese",
       "title": "Schokoladen-Lava-Cake mit Hüttenkäse",
       "portions": 1,
