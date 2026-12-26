@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Geröstete Karottenbänder mit Soja-Ahorn-Glasur",
+  "author": {
+    "@type": "Person",
+    "name": "Chef Fatty"
+  },
+  "description": "Geröstet und in Sojasauce, Ahornsirup und Butter gewendet, nach Chef Fatty",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+    "6  Karotten (zu Bändern geschält)",
+    "1 EL Butter",
+    "Frühlingszwiebeln (in Scheiben, Menge unklar, nur auf der Rezeptseite)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Karotten nicht in Stücke schneiden, sondern mit einem scharfen Sparschäler der Länge nach bis zum Kern zu langen, gleichmässig dicken Bändern schälen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Karottenbänder mit 1 EL Olivenöl und Salz mischen. Salzmenge: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "⏲️ Auf einem Blech bei 220 °C (Quelle: 425 °F) 12 bis 15 Min. rösten, bis die Bänder weich sind und leicht karamellisierte Ränder haben. Nach der Hälfte der Zeit einmal wenden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "In der Zwischenzeit 1 EL Sojasauce, 1 EL Ahornsirup und 1 EL Butter in einer kleinen Pfanne kurz zusammen erwärmen, bis eine dünne Glasur entsteht."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die heissen, gerösteten Karottenbänder in der Glasur wenden, bis sie glänzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Mit Chiliflocken bestreuen und mit gerösteten Sesamsamen und Frühlingszwiebeln in Scheiben garnieren. Mengen: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Sojasauce sparsam verwenden, Chili und Sesam weglassen, weich geröstete Bänder klein schneiden und abkühlen lassen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/geroestete-karottenbaender-soja-ahorn-glasur/",
+  "cookTime": "PT20M",
+  "totalTime": "PT20M"
+}
