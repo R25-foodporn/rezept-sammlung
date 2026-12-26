@@ -726,6 +726,18 @@
       "vorrat_count": 5
     },
     {
+      "slug": "kartoffel-ei-quiche",
+      "title": "Kartoffel-Ei-Quiche",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kartoffel-ei-quiche/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkartoffel-ei-quiche%2F&source=web",
+      "source_json": "recipes/kartoffel-ei-quiche.json",
+      "frisch_count": 9,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/kartoffel-ei-quiche/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkartoffel-ei-quiche%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
+    },
+    {
       "slug": "kartoffel-kaese-wrap",
       "title": "Kartoffel-Käse-Wrap",
       "portions": 2,
