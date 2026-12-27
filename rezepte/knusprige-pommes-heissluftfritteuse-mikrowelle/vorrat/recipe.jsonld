@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Knusprige Pommes aus der Heissluftfritteuse (vorgegart in der Mikrowelle) · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Juan Burger (@juan.viking)"
+  },
+  "description": "Kartoffelstäbchen aus Mikrowelle und Heissluftfritteuse, nach Juan Burger",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Öl (für die Heissluftfritteuse, Sorte und Menge unklar)",
+    "Salz (Menge unklar)",
+    "Pfeffer (Menge unklar)",
+    "Pommes-Gewürz (etwas, Menge unklar)",
+    "Rindertalg (optional, geschmolzen, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Kartoffeln zuerst in Scheiben und dann in Stäbchen schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Stäbchen in kaltem Wasser waschen, bis das Wasser klar bleibt. Das Wasser so gut wie möglich abgiessen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "⏲️ Die Stäbchen 3 Min. in der Mikrowelle garen. Einige Male wenden, damit sie gleichmässig garen, und nochmals 3 Min. garen. Mikrowellenleistung: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "⏲️ Die Stäbchen abdampfen lassen und ohne Öl in die Heissluftfritteuse geben. 10 Min. bei 200 °C garen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "⏲️ Das Öl dazugeben und weitere 15 Min. bei 200 °C fertig garen. Zwischendurch immer wieder kontrollieren, damit nichts anbrennt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Die Pommes herausnehmen und in eine Schüssel geben. Optional mit geschmolzenem Rindertalg abschmecken. Mit Salz, Pfeffer und etwas Pommes-Gewürz würzen, gut durchschütteln und anrichten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Salz, Pfeffer und Pommes-Gewürz weglassen oder nur sparsam verwenden, die Pommes gut abkühlen lassen und für kleine Kinder in mundgerechte Stücke schneiden."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/knusprige-pommes-heissluftfritteuse-mikrowelle/vorrat/"
+}

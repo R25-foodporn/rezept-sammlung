@@ -855,6 +855,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "knusprige-pommes-heissluftfritteuse-mikrowelle",
+      "title": "Knusprige Pommes aus der Heissluftfritteuse (vorgegart in der Mikrowelle)",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/knusprige-pommes-heissluftfritteuse-mikrowelle/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fknusprige-pommes-heissluftfritteuse-mikrowelle%2F&source=web",
+      "source_json": "recipes/knusprige-pommes-heissluftfritteuse-mikrowelle.json",
+      "frisch_count": 1,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/knusprige-pommes-heissluftfritteuse-mikrowelle/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fknusprige-pommes-heissluftfritteuse-mikrowelle%2Fvorrat%2F&source=web",
+      "vorrat_count": 5
+    },
+    {
       "slug": "knusprige-pommes-ohne-fritteuse",
       "title": "Knusprige Pommes ohne Fritteuse",
       "portions": 2,
