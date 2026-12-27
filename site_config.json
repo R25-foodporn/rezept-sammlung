@@ -663,6 +663,18 @@
       "vorrat_count": 2
     },
     {
+      "slug": "italienische-bolognese-soffritto-pancetta-milch",
+      "title": "Italienische Bolognese mit Soffritto, Pancetta und Milch",
+      "portions": "12 bis 16",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/italienische-bolognese-soffritto-pancetta-milch/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fitalienische-bolognese-soffritto-pancetta-milch%2F&source=web",
+      "source_json": "recipes/italienische-bolognese-soffritto-pancetta-milch.json",
+      "frisch_count": 6,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/italienische-bolognese-soffritto-pancetta-milch/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fitalienische-bolognese-soffritto-pancetta-milch%2Fvorrat%2F&source=web",
+      "vorrat_count": 7
+    },
+    {
       "slug": "jamaikanischer-ital-eintopf",
       "title": "Jamaikanischer Ital-Eintopf",
       "portions": 4,
