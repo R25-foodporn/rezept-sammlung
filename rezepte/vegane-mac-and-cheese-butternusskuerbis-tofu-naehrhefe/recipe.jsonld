@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Vegane High-Protein-Mac-and-Cheese mit Butternusskürbis, Tofu, Nährhefe und Erbsen",
+  "author": {
+    "@type": "Person",
+    "name": "Broccoli Mum (@broccoli_mum)"
+  },
+  "description": "Macaroni in cremiger Sauce aus gedämpftem Butternusskürbis, Karotten, Zwiebel, Tofu und Nährhefe, mit TK-Erbsen, nach Broccoli Mum",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "Butternusskürbis (Menge unklar, geschält)",
+    "einige  Karotten (Menge unklar)",
+    "1  Zwiebel",
+    "Macaroni (Menge unklar, optional Protein-Macaroni)",
+    "1 Block extra fester Tofu (samt Flüssigkeit)",
+    "1 Block Räuchertofu",
+    "Sojamilch (Menge unklar, so viel wie zum Mixen nötig)",
+    "½  Zitrone (nur den Saft)",
+    "TK-Erbsen (Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Butternusskürbis schälen, mit den Karotten und der Zwiebel grob schneiden, in einen grossen Topf geben, mit Wasser bedecken und weich dämpfen. Dämpfzeit: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "In der Zwischenzeit die Macaroni nach Packungsangabe kochen. Empfehlung der Quelle: Protein-Macaroni, falls erhältlich."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Das gedämpfte Gemüse mit 1 Block extra festem Tofu samt Flüssigkeit, 1 Block Räuchertofu, Nährhefe, Knoblauchpulver, Salz, dem Saft der halben Zitrone, Sojamilch und Maisstärke in den Mixer geben. Mengen: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Alles vollständig glatt und cremig mixen und dabei so viel Sojamilch zugeben, bis sich alles gut mixen lässt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die Sauce zurück in den Topf geben und erhitzen, bis sie eindickt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Die gekochten Macaroni dazugeben und mit der Sauce vermischen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Die TK-Erbsen untermischen und etwas Nährhefe darüberstreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Salz und Räuchertofu weglassen oder nur mild würzen und gut abkühlen lassen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/vegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe/"
+}

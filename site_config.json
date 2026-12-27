@@ -1669,6 +1669,18 @@
       "frisch_count": 4
     },
     {
+      "slug": "vegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe",
+      "title": "Vegane High-Protein-Mac-and-Cheese mit Butternusskürbis, Tofu, Nährhefe und Erbsen",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/vegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fvegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe%2F&source=web",
+      "source_json": "recipes/vegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe.json",
+      "frisch_count": 9,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/vegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fvegane-mac-and-cheese-butternusskuerbis-tofu-naehrhefe%2Fvorrat%2F&source=web",
+      "vorrat_count": 4
+    },
+    {
       "slug": "weisskohl-aus-dem-ofen",
       "title": "Weisskohl aus dem Ofen",
       "portions": "unklar",
