@@ -987,6 +987,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "koreanische-kartoffelbroetchen-ohne-mehl-weizen",
+      "title": "Koreanische Kartoffelbrötchen ohne Mehl und Weizen (Kartoffel und Süsskartoffel)",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/koreanische-kartoffelbroetchen-ohne-mehl-weizen/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkoreanische-kartoffelbroetchen-ohne-mehl-weizen%2F&source=web",
+      "source_json": "recipes/koreanische-kartoffelbroetchen-ohne-mehl-weizen.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/koreanische-kartoffelbroetchen-ohne-mehl-weizen/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkoreanische-kartoffelbroetchen-ohne-mehl-weizen%2Fvorrat%2F&source=web",
+      "vorrat_count": 3
+    },
+    {
       "slug": "lachsfilet-dill-schalotten-kruste",
       "title": "Lachsfilet aus dem Ofen mit Dill-Schalotten-Kruste und Zitronen-Dill-Salat",
       "portions": "unklar",
