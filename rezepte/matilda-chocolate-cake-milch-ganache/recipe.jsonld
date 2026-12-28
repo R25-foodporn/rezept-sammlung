@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Matilda Chocolate Cake aus einer Form, ohne Mixer, mit Milch getränkt und mit Schokoladen-Ganache",
+  "author": {
+    "@type": "Person",
+    "name": "Sivan's Kitchen (@Sivanskitchenla)"
+  },
+  "description": "Direkt in der Form gerührt, mit Kaffee, Milchtrank und Ganache, nach Sivan's Kitchen",
+  "recipeYield": "16 bis 20 Portionen",
+  "recipeIngredient": [
+    "3  Eier (grosse, Zimmertemperatur)",
+    "360 ml Milch (Quelle: 1½ cups)",
+    "120 ml Milch oder Kokosmilch (für den Trank, Quelle: ½ cup)",
+    "240 ml Vollrahm (für die Ganache, Quelle: 1 cup)",
+    "Vanilleglace (optional zum Servieren, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Eier etwa 30 Min. vor dem Backen aus dem Kühlschrank nehmen, damit sie Zimmertemperatur haben. Den Ofen auf 175 °C vorheizen. Ober-/Unterhitze oder Umluft: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die 3 Eier direkt in die runde Backform von 32 cm aufschlagen und gut verquirlen. Den Zucker nach und nach unter Rühren dazugeben, danach Öl, Milch und Vanilleextrakt, bis alles gut verbunden ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Mehl, Kakao, Backpulver, Natron und Salz direkt über die flüssigen Zutaten sieben. Vorsichtig verrühren, bis alles gerade verbunden ist, und trockene Reste vom Boden und Rand einarbeiten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Den heissen Kaffee langsam dazugiessen und ständig rühren, bis der Teig glatt ist. Der Teig ist dünnflüssig, so soll er sein."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "⏲️ Ca. 45 Min. backen, bis ein Zahnstocher in der Mitte sauber herauskommt oder nur wenige feuchte Krümel daran hängen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Währenddessen die Schokoladentropfen in eine hitzebeständige Schüssel geben. Den Vollrahm erhitzen, bis er heiss ist und gerade zu köcheln beginnt, über die Schokolade giessen und 2 bis 3 Min. stehen lassen. Glatt und glänzend rühren und etwas abkühlen und eindicken lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Die Milch oder Kokosmilch für den Trank erwärmen. Den warmen Kuchen mit einem Holzspiess einstechen, die warme Milch langsam und gleichmässig darübergiessen und einziehen lassen. Abkühlen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Die Ganache grosszügig über den ganzen Kuchen giessen und bis zum Rand verstreichen. Mit Streuseln dekorieren und mit Vanilleglace servieren. Mengen von Streuseln und Glace: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Der Kuchen enthält Kaffee, Halbbitterschokolade, Salz und viel Zucker. Für Kinder laut Quelle heisses Wasser statt Kaffee verwenden oder entkoffeinierten Kaffee nehmen, ein kleines Stück servieren und gut abkühlen lassen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/matilda-chocolate-cake-milch-ganache/",
+  "prepTime": "PT15M",
+  "cookTime": "PT45M"
+}

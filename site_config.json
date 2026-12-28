@@ -1059,6 +1059,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "matilda-chocolate-cake-milch-ganache",
+      "title": "Matilda Chocolate Cake aus einer Form, ohne Mixer, mit Milch getränkt und mit Schokoladen-Ganache",
+      "portions": "16 bis 20",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/matilda-chocolate-cake-milch-ganache/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmatilda-chocolate-cake-milch-ganache%2F&source=web",
+      "source_json": "recipes/matilda-chocolate-cake-milch-ganache.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/matilda-chocolate-cake-milch-ganache/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fmatilda-chocolate-cake-milch-ganache%2Fvorrat%2F&source=web",
+      "vorrat_count": 11
+    },
+    {
       "slug": "mega-protein-eis",
       "title": "Mega-Protein-Eis",
       "portions": 1,
