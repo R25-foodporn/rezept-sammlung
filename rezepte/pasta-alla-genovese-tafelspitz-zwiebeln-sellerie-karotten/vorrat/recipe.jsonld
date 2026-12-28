@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Pasta alla Genovese mit geschmortem Tafelspitz, Zwiebeln, Sellerie und Karotten · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Joeskochwelt (@joeskochwelt6357)"
+  },
+  "description": "Tafelspitz gut drei Stunden mit Zwiebeln, Staudensellerie und Karotten geschmort, Fleisch zerzupft, Pasta direkt im Topf gegart, mit Parmesan, nach Joeskochwelt",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+    "1 l Rinderbrühe",
+    "2 bis 3 EL Tomatenmark (in der Zubereitung 3 EL)",
+    "2  Lorbeerblätter",
+    "3  Wacholderbeeren",
+    "Öl (zum Anbraten, reichlich, Menge unklar)",
+    "Salz (nach Geschmack, Menge unklar)",
+    "Pfeffer (nach Geschmack, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Karotten schälen und zusammen mit den Zwiebeln und dem Staudensellerie in kleine Stücke schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Den Tafelspitz salzen und in vier möglichst gleich grosse Stücke schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Reichlich Öl in einem grossen Topf erhitzen und das Fleisch von allen Seiten scharf anbraten. Sobald es rundherum Farbe bekommen hat, kurz herausnehmen. Ölmenge: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Das vorbereitete Gemüse in den Topf geben und kurz anbraten. Dann 3 EL Tomatenmark dazugeben und kurz mitrösten."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Das Fleisch wieder einsetzen, mit 1 l Rinderbrühe aufgiessen und 2 Lorbeerblätter sowie 3 Wacholderbeeren dazugeben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ Bei niedriger Hitze gut 3 Stunden köcheln lassen, bis das Fleisch sehr zart ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Nach der Schmorzeit die Pasta direkt in den Topf geben und nach Packungsangabe garen. Währenddessen das Rindfleisch mit zwei Gabeln zerzupfen und wieder in den Topf geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Anrichten und mit frisch geriebenem Parmesan bestreuen. Mit Salz und Pfeffer abschmecken. Vorschlag, nicht ausdrücklich in der Quelle: Lorbeerblätter und Wacholderbeeren vor dem Servieren entfernen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: vor dem Nachsalzen eine Portion abnehmen, Lorbeerblätter und Wacholderbeeren vollständig entfernen, Fleisch fein zerzupfen, Pasta klein schneiden und gut abkühlen lassen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/pasta-alla-genovese-tafelspitz-zwiebeln-sellerie-karotten/vorrat/"
+}
