@@ -1,0 +1,56 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Karamellisierte Zwiebel-Blumenkohl-Pasta",
+  "author": {
+    "@type": "Person",
+    "name": "Joeskochwelt (@joeskochwelt6357)"
+  },
+  "description": "Pasta in cremiger Sauce aus püriertem Blumenkohl, mit karamellisierten Zwiebeln, Rahm und Petersilie, nach Joeskochwelt",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "1  Blumenkohl (Gewicht unklar)",
+    "4  Zwiebeln",
+    "Butter (etwas, Menge unklar)",
+    "200 ml Vollrahm (Quelle: Sahne)",
+    "Petersilie (etwas, gehackt, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Blumenkohl vom Strunk schneiden und in kleine Röschen teilen. Die Röschen in einen Topf mit heissem Salzwasser geben und ⏲️ ca. 10 bis 15 Min. weich köcheln."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Währenddessen etwas Butter in eine Pfanne geben und die vier Zwiebeln in feine Streifen schneiden. Die Zwiebeln in die Pfanne geben, mit etwas Zucker bestreuen und bei mittlerer Hitze langsam karamellisieren lassen, bis sie schön goldbraun und weich sind. Butter- und Zuckermenge: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Nebenbei die 500 g Nudeln nach Packungsanleitung kochen, ⏲️ ca. 10 bis 12 Min."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Den gekochten Blumenkohl zusammen mit zwei Kellen Blumenkohlwasser in einen Mixer geben und zu einer richtig cremigen Sauce pürieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die Blumenkohlsauce zu den karamellisierten Zwiebeln in die Pfanne geben. 200 ml Vollrahm, etwas gehackte Petersilie, Salz, Pfeffer und eine gute Portion Joes Pasta Buddy dazugeben und alles gut verrühren. Menge Joes Pasta Buddy: unklar. Vorschlag, nicht aus der Quelle: ohne Joes Pasta Buddy eine andere Pastagewürzmischung oder getrocknete italienische Kräuter nehmen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Die fertig gekochten Nudeln direkt in die Sauce geben, alles noch kurz miteinander köcheln lassen und ordentlich verrühren. Vorschlag, nicht aus der Quelle: eine zu dicke Sauce mit etwas Kochwasser verdünnen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: den Zucker weglassen, vor dem Würzen mit Salz, Pfeffer und Gewürzmischung eine Portion abnehmen, die Pasta klein schneiden und gut abkühlen lassen."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/karamellisierte-zwiebel-blumenkohl-pasta/"
+}

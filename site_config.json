@@ -714,6 +714,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "karamellisierte-zwiebel-blumenkohl-pasta",
+      "title": "Karamellisierte Zwiebel-Blumenkohl-Pasta",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/karamellisierte-zwiebel-blumenkohl-pasta/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkaramellisierte-zwiebel-blumenkohl-pasta%2F&source=web",
+      "source_json": "recipes/karamellisierte-zwiebel-blumenkohl-pasta.json",
+      "frisch_count": 5,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/karamellisierte-zwiebel-blumenkohl-pasta/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fkaramellisierte-zwiebel-blumenkohl-pasta%2Fvorrat%2F&source=web",
+      "vorrat_count": 5
+    },
+    {
       "slug": "karotten-tarte-tatin",
       "title": "Karotten-Tarte-Tatin",
       "portions": "unklar",
