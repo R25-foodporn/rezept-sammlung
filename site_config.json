@@ -1531,6 +1531,18 @@
       "vorrat_count": 4
     },
     {
+      "slug": "schokoladenkuchen-ganache-schokoladen-cornflakes",
+      "title": "Schokoladenkuchen mit Ganache und knusprigen Schokoladen-Cornflakes",
+      "portions": "unklar",
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladenkuchen-ganache-schokoladen-cornflakes/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschokoladenkuchen-ganache-schokoladen-cornflakes%2F&source=web",
+      "source_json": "recipes/schokoladenkuchen-ganache-schokoladen-cornflakes.json",
+      "frisch_count": 2,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladenkuchen-ganache-schokoladen-cornflakes/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschokoladenkuchen-ganache-schokoladen-cornflakes%2Fvorrat%2F&source=web",
+      "vorrat_count": 9
+    },
+    {
       "slug": "schwarzkummel-honig",
       "title": "Schwarzkümmel-Honig",
       "portions": "unklar",

@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Schokoladenkuchen mit Ganache und knusprigen Schokoladen-Cornflakes · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "Sivan's Kitchen (@Sivanskitchenla)"
+  },
+  "description": "Weicher Schokoladenkuchen in drei Schichten, nach Sivan's Kitchen",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "ca. 180 ml Ahornsirup (Quelle: ¾ Cup)",
+    "120 ml neutrales Öl (Quelle: ½ Cup)",
+    "120 ml Kaffee (gebrüht oder Kokosmilch oder Milch)",
+    "30 g ungesüsster Kakao (Quelle: ¼ Cup)",
+    "5 Cups Cornflakes",
+    "1½ Cups selbsttreibendes Mehl (Gewicht unklar)",
+    "396 g Halbbitter-Schokolade (je 198 g Ganache und Belag)",
+    "Salz (1 Prise, optional)",
+    "1 TL Kokosöl"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Ofen auf 177 °C vorheizen und eine rechteckige Backform von ca. 23 × 33 cm einfetten. Ober-/Unterhitze oder Umluft: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Eier, Ahornsirup, Öl und Kaffee oder die gewählte Milch im Mixer oder in der Küchenmaschine ⏲️ weniger als 30 Sekunden mixen, bis alles verbunden ist. Alternativ in einer Schüssel mit dem Schwingbesen verrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Kakao, Mehl und optional Salz dazugeben und nur zweimal kurz mixen oder vorsichtig verrühren. Sichtbare Mehlreste mit dem Teigschaber unterheben. Zu langes Rühren macht den Kuchen fest. In die Form füllen und ⏲️ 25 bis 30 Min. backen, bis ein Zahnstocher in der Mitte sauber herauskommt."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Während der Kuchen backt, Vollrahm und 198 g Schokolade in einer mikrowellengeeigneten Schüssel in Abständen von ⏲️ 30 Sekunden erwärmen und jeweils umrühren, bis die Ganache glatt und giessfähig ist. Laut Quelle meist 3 bis 4 Durchgänge; alternativ im Wasserbad."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Die übrigen 198 g Schokolade mit dem Kokosöl ebenfalls in Abständen von ⏲️ 30 Sekunden schmelzen und jeweils umrühren. Die Cornflakes vorsichtig mit den Händen zerdrücken, die Schokolade darübergiessen und wenden, bis alles gleichmässig überzogen ist."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Den Kuchen ⏲️ 10 Min. abkühlen lassen, dann überall mit einer Gabel einstechen. Die Ganache darübergiessen, damit sie einzieht, und die Schokoladen-Cornflakes gleichmässig darauf verteilen. Abdecken und einige Stunden kühlen, bis er fest ist, dann schneiden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Varianten laut Quelle: Statt selbsttreibendem Mehl 1½ Cups Weissmehl und 1 TL Backpulver. Glutenfrei: 2 Cups Mandelmehl und 1 TL Backpulver. Milchfrei: im Teig Kaffee oder Kokosmilch, für die Ganache milchfreien Vollrahm und in beiden Schichten milchfreie Halbbitter-Schokolade verwenden."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Milch oder Kokosmilch statt Kaffee verwenden, keinen rohen Teig probieren lassen und höchstens ein kleines Stück geben. Der harte Belag ist für Kleinkinder ungeeignet."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Hinweis zur Quelle: Dieses Rezept folgt dem Rezeptkommentar des Kanals. Im Video werden ½ Cup Ahornsirup (ca. 120 ml) und ⅓ Cup Kakao genannt, im Kommentar ¾ Cup Ahornsirup (ca. 180 ml) und ¼ Cup Kakao (30 g)."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladenkuchen-ganache-schokoladen-cornflakes/vorrat/"
+}
