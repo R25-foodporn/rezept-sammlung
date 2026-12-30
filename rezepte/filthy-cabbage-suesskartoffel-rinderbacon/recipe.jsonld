@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Weisskohl mit Rinderhack und Rinderbacon auf Süsskartoffeln («Filthy Cabbage»)",
+  "author": {
+    "@type": "Person",
+    "name": "BigYellowGuyCooks (@BigYellowGuy)"
+  },
+  "description": "Gewürzter Weisskohl mit Rinderhack, Peperoni und knusprigem Rinderbacon auf gebackenen Süsskartoffeln, nach BigYellowGuyCooks",
+  "recipeYield": "Portionen unklar",
+  "recipeIngredient": [
+    "ca. 1,36 kg Rinderhack (20 % Fett, Quelle: 3 lbs 80/20)",
+    "ca. 285 g Rinderbacon (Quelle: 10 oz)",
+    "1 Kopf Weisskohl (gross, ca. 1,25 bis 1,36 kg, Quelle: 2¾ bis 3 lbs, in dicke Stücke geschnitten)",
+    "1  Zwiebel (gross, grob geschnitten)",
+    "1  roter Peperoni (grob geschnitten)",
+    "1  gelber Peperoni (grob geschnitten)",
+    "5 Zehen Knoblauch (fein gehackt)",
+    "1  Jalapeño (fein gehackt)",
+    "Süsskartoffeln (gebacken, zum Servieren, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Den Rinderbacon klein schneiden und knusprig braten, dann beiseitelegen. Das Rinderhack im Baconfett bei mittlerer bis hoher Hitze anbraten, bis es eine gute Kruste hat. Einen Teil des überschüssigen Fetts entfernen, aber genug für die Sauce in der Pfanne lassen. Hinweis des Kanals: Mit Schweinebacon muss eventuell mehr Fett entfernt werden, da er meist mehr Fett abgibt als Rinderbacon."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Zwiebel, Knoblauch und Jalapeño dazugeben und dünsten, bis sie weich werden. Das Tomatenmark dazugeben, im ausgelassenen Fett anrösten und dann alles vermengen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die Gewürze dazugeben: salzfreie Tony's Gewürzmischung, getrocknete Petersilie, Salz, Chiliflocken, italienische Kräuter, geräuchertes Paprikapulver und Paprikapulver. Danach das Mehl unterrühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die grob geschnittenen Peperoni, die Rinderbrühe, die Worcestershire-Sauce und die Hälfte des knusprigen Bacons dazugeben. Gut umrühren, probieren und bei Bedarf nachwürzen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Den in dicke Stücke geschnittenen Weisskohl je nach Pfannengrösse portionsweise dazugeben und rühren, bis der ganze Kohl mit Sauce überzogen ist. Die Pfanne zudecken und die Hitze reduzieren. Hinweis des Kanals: Dicke Stücke halten beim Kochen besser zusammen, der Kohl fällt stark zusammen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "⏲️ 10 bis 15 Min. zugedeckt köcheln lassen, bis der Weisskohl die gewünschte Konsistenz hat. Ist die Sauce zu dünn, einige Minuten ohne Deckel einkochen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Den restlichen knusprigen Bacon darüber verteilen, auf gebackenen Süsskartoffeln servieren und mit frisch gemahlenem schwarzem Pfeffer bestreuen. Menge, Backzeit und Ofentemperatur der Süsskartoffeln: unklar."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Jalapeño und Chiliflocken weglassen, vor dem Salzen und vor der Zugabe des Bacons eine Portion abnehmen, das Fleisch fein zerzupfen und gut abkühlen lassen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Hinweis zur Quelle: Im Video nennt der Kanal rote, gelbe und orange Peperoni, der schriftliche Rezeptkommentar je 1 roten und 1 gelben Peperoni. Hier gilt der Kommentar."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/filthy-cabbage-suesskartoffel-rinderbacon/",
+  "cookTime": "PT10 bis 15 Min.M"
+}
