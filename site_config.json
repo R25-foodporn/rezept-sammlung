@@ -1411,6 +1411,18 @@
       "vorrat_count": 2
     },
     {
+      "slug": "proteinreiche-koreanische-bbq-pouletschenkel",
+      "title": "Proteinreiche koreanische BBQ-Pouletschenkel",
+      "portions": 4,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/proteinreiche-koreanische-bbq-pouletschenkel/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fproteinreiche-koreanische-bbq-pouletschenkel%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "source_json": "recipes/proteinreiche-koreanische-bbq-pouletschenkel.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/proteinreiche-koreanische-bbq-pouletschenkel/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fproteinreiche-koreanische-bbq-pouletschenkel%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "vorrat_count": 9
+    },
+    {
       "slug": "quinoa-milchreis-ohne-zucker",
       "title": "Quinoa-Milchreis ohne Zucker",
       "portions": 2,

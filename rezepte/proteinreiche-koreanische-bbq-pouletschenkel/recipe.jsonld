@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Proteinreiche koreanische BBQ-Pouletschenkel",
+  "author": {
+    "@type": "Person",
+    "name": "Legend's_Cooking (@Legends_Cooking)"
+  },
+  "description": "Poulet-Oberschenkel in Gochujang-Marinade, Ofen oder Airfryer",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+    "8 Stück Poulet-Oberschenkel (ohne Knochen und ohne Haut, Gewicht unklar)",
+    "4 Stück Knoblauchzehen (fein gehackt)",
+    "1 TL Ingwer (gerieben)",
+    "Frühlingszwiebeln (zum Bestreuen, Menge unklar)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die Poulet-Oberschenkel mit Sesamöl, Sojasauce, Gochujang, Essig, Honig, fein gehacktem Knoblauch, geriebenem Ingwer, Salz und Pfeffer gut vermischen. Wer es süsser mag, gibt optional 1 EL Süssungsmittel nach Wahl dazu."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Das Poulet mindestens 15 Min. marinieren. Für möglichst viel Geschmack über Nacht im Kühlschrank marinieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Im Ofen 18 bis 20 Min. garen oder in der Heissluftfritteuse 12 Min., jeweils bei rund 232 °C (Quelle: 450 °F)."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Mit Reis servieren und mit Frühlingszwiebeln und Sesam bestreuen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Das Poulet ganz durchgaren. Eine separate Portion mit weniger Gochujang, Sojasauce und Honig zubereiten. Bei Kindern unter einem Jahr keinen Honig geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Hinweis zur Quelle: Im Video heisst es «Honig oder ein beliebiges Süssungsmittel», Sojasauce und Essig werden ohne Sorte genannt, und Sesam wird nicht erwähnt. Hier gilt die schriftliche Beschreibung. Marinierzeit, Temperatur und Garzeiten stehen nur in der Beschreibung."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/proteinreiche-koreanische-bbq-pouletschenkel/"
+}
