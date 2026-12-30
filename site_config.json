@@ -1555,6 +1555,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "schokoladenpudding-hart-gekochte-eier-datteln",
+      "title": "Schokoladenpudding mit hart gekochten Eiern und Datteln",
+      "portions": 2,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladenpudding-hart-gekochte-eier-datteln/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschokoladenpudding-hart-gekochte-eier-datteln%2F&source=web&baseQuantity=2&requestedQuantity=2",
+      "source_json": "recipes/schokoladenpudding-hart-gekochte-eier-datteln.json",
+      "frisch_count": 3,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladenpudding-hart-gekochte-eier-datteln/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fschokoladenpudding-hart-gekochte-eier-datteln%2Fvorrat%2F&source=web&baseQuantity=2&requestedQuantity=2",
+      "vorrat_count": 4
+    },
+    {
       "slug": "schwarzkummel-honig",
       "title": "Schwarzkümmel-Honig",
       "portions": "unklar",

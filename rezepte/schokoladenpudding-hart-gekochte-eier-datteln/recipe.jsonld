@@ -1,0 +1,54 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "Schokoladenpudding mit hart gekochten Eiern und Datteln",
+  "author": {
+    "@type": "Person",
+    "name": "Ralston D'Souza (@LivEzy)"
+  },
+  "description": "Hart gekochte Eier mit Kakao, Milch und Datteln, gekühlt",
+  "recipeYield": "2 Portionen",
+  "recipeIngredient": [
+    "5  Eier (hart gekocht)",
+    "4 Stück Datteln (80 g)",
+    "150 ml Milch (80 ml bei der Honigvariante)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Die 5 hart gekochten Eier schälen. Kochzeit der Eier: unklar, Quelle ohne Angabe."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Die Eier mit dem Kakaopulver, den Datteln, der Milch, einem Schuss Vanilleextrakt und einer Prise Salz in den Mixer geben und zu einer glatten Masse pürieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die Masse auf zwei Gläser verteilen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Die Gläser ⏲️ mindestens 1 Std. oder über Nacht in den Kühlschrank stellen. Laut Quelle gilt: je länger, desto besser."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Variante laut Quelle: Im ursprünglichen Rezept wurden 80 g Honig statt der Datteln verwendet, dazu 80 ml Milch."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Nur durchgegarte Eier verwenden, das Salz weglassen und wegen des Zuckers aus den Datteln und dem Kakao nur eine kleine Portion geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Hinweis zur Quelle: Zu Beginn des Videos nennt der Kanal Honig, im Video verwendet er dann Datteln. Hier gilt der Rezeptkommentar des Kanals mit Datteln."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/schokoladenpudding-hart-gekochte-eier-datteln/"
+}
