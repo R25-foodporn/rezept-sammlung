@@ -651,6 +651,18 @@
       "vorrat_count": 9
     },
     {
+      "slug": "high-protein-kaiserschmarrn-backofen",
+      "title": "High Protein Kaiserschmarrn aus dem Backofen",
+      "portions": 4,
+      "page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/high-protein-kaiserschmarrn-backofen/",
+      "bring_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fhigh-protein-kaiserschmarrn-backofen%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "source_json": "recipes/high-protein-kaiserschmarrn-backofen.json",
+      "frisch_count": 4,
+      "vorrat_page_url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/high-protein-kaiserschmarrn-backofen/vorrat/",
+      "bring_vorrat_deeplink": "https://api.getbring.com/rest/bringrecipes/deeplink?url=https%3A%2F%2Fr25-foodporn.github.io%2Frezept-sammlung%2Frezepte%2Fhigh-protein-kaiserschmarrn-backofen%2Fvorrat%2F&source=web&baseQuantity=4&requestedQuantity=4",
+      "vorrat_count": 7
+    },
+    {
       "slug": "honig-chipotle-limetten-pulled-chicken",
       "title": "Honig-Chipotle-Limetten-Pulled-Chicken",
       "portions": 10,

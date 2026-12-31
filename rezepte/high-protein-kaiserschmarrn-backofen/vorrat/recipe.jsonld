@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": "High Protein Kaiserschmarrn aus dem Backofen · Vorrat",
+  "author": {
+    "@type": "Person",
+    "name": "ANA + NINA"
+  },
+  "description": "Kaiserschmarrn mit Skyr, in der Bratpfanne im Ofen gebacken",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+    "60 g Weissmehl",
+    "1 EL Zucker",
+    "1 EL Puderzucker (zum Bestreuen)",
+    "1 Prise Salz",
+    "Zwetschgen- oder Apfelkompott (zum Servieren, Menge unklar)",
+    "2 bis 3 EL Rosinen (optional)",
+    "Proteinpulver (optional, ein Löffel, neutral oder Vanille)"
+  ],
+  "recipeInstructions": [
+    {
+      "@type": "HowToStep",
+      "position": 1,
+      "text": "Eiweiss und Eigelb trennen. Das Eigelb mit dem Zucker, der Milch und dem Skyr, laut Zutatenliste, oder Joghurt, laut Zubereitung, zu einem glatten Teig rühren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 2,
+      "text": "Das Eiweiss mit dem Salz steif schlagen. Die Hälfte des Eiweisses abwechselnd mit dem Mehl zum Teig geben und das Mehl dabei in die Schüssel sieben, damit keine Klümpchen entstehen. Das restliche Eiweiss vorsichtig mit einer Teigkarte unterheben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 3,
+      "text": "Die Butter in einer Bratpfanne schmelzen und den Teig hineingiessen. Grösse der Bratpfanne: unklar, Quelle ohne Angabe."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 4,
+      "text": "Im vorgeheizten Backofen bei ca. 200 °C Ober- und Unterhitze ⏲️ 15 Min. backen, danach in Viertel teilen, wenden und weitere 10 Min. fertig backen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 5,
+      "text": "Mit Puderzucker bestreuen und je nach Lust mit Zwetschgen- oder Apfelkompott servieren. Laut Quelle am besten direkt warm servieren."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 6,
+      "text": "Tipps der Quelle: Eier direkt aus dem Kühlschrank verwenden. Optional 2 bis 3 EL Rosinen in den Teig oder in der Bratpfanne dazugeben. Statt Kompott passen auch Beeren. Optional einen Löffel Proteinpulver, neutral oder Vanille, in den Teig geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 7,
+      "text": "Hinweis zur Quelle: Die Zutatenliste nennt 4 EL Skyr, der erste Schritt der Zubereitung spricht von Joghurt. Die Rezeptkarte nennt 30 ml Butter, die Beschreibung des eingebetteten Videos 30 g Butter. Beide Angaben bleiben stehen."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 8,
+      "text": "Vorschlag für Kleinkinder, nicht aus der Quelle: Den Kaiserschmarrn ganz durchbacken und wegen Zucker und Puderzucker nur eine kleine Portion geben."
+    },
+    {
+      "@type": "HowToStep",
+      "position": 9,
+      "text": "Bildquelle: ANA + NINA, Rezeptbild der Webseite, quadratisch zugeschnitten."
+    }
+  ],
+  "url": "https://r25-foodporn.github.io/rezept-sammlung/rezepte/high-protein-kaiserschmarrn-backofen/vorrat/",
+  "prepTime": "PT10M",
+  "cookTime": "PT25M",
+  "totalTime": "PT35M"
+}
